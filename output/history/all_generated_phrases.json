@@ -25009,7 +25009,399 @@
       "transliteration": "ai aDUS buNĂtate în ÎNcăpere",
       "category": "Kindness",
       "generated_at": "2026-11-27T23:20:16.570842"
+    },
+    {
+      "english": "What stop is next, please?",
+      "romanian": "Care este următoarea stație, vă rog?",
+      "transliteration": "KaRe esTe urMaaToaRea staȚIe, va rog?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Does this bus go near the mall?",
+      "romanian": "Autobuzul ăsta trece pe lângă mall?",
+      "transliteration": "AU-tbuZul aies-ta TRE-ce pe laNGa mall?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "How long until it arrives?",
+      "romanian": "Cât mai durează până sosește?",
+      "transliteration": "KaT mai DU-reaZă PÂNă SO-sește?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Is there space for my stroller?",
+      "romanian": "E loc și pentru cărucior?",
+      "transliteration": "E loc și penTRU căruCIO R?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Do I need to validate this ticket?",
+      "romanian": "Trebuie să compostezi biletul?",
+      "transliteration": "TRE-buie să komPOS-tezi biLe-tul?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Where is the elevator, please?",
+      "romanian": "Unde e liftul, vă rog?",
+      "transliteration": "UN-de e LIFTul, va rog?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I can hear my stop coming soon.",
+      "romanian": "Simt că urmează stația mea.",
+      "transliteration": "SIMt că urMEaZă staȚIA meA.",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I stop fighting what is.",
+      "romanian": "Oprește-mă din lupta cu ce e acum.",
+      "transliteration": "OPREȘTE-mă din LUPta cu ce e aCum",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I let my mind wander, safely.",
+      "romanian": "Las mintea să rătăcească, în siguranță.",
+      "transliteration": "LAS MINTEA să RĂTĂCEASCĂ, în SIgurANță",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "My body leads me back to calm.",
+      "romanian": "Corpul mă aduce înapoi la calm.",
+      "transliteration": "CORPUL mă aduCe ÎNapoi la CALM",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I unclutter my thoughts right now.",
+      "romanian": "Curăț gândurile, chiar acum.",
+      "transliteration": "CUrăț GÂNDurile, chiar ACum",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "One sip, then I breathe again.",
+      "romanian": "Înghit o înghițitură, apoi respir iar.",
+      "transliteration": "ÎNGHIT o ÎNGHIțitură, APoi resPIr iAR",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I choose gentleness over pressure.",
+      "romanian": "Aleg blândețea în locul presiunii.",
+      "transliteration": "ALEG BLÂNDețea în LOcul preSIUNii",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I release the need to control.",
+      "romanian": "Renunț la nevoia de a controla totul.",
+      "transliteration": "REnunț la neVOia de a conTROla TOtul",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Make room for joy, right now.",
+      "romanian": "Fă loc pentru bucurie, chiar acum.",
+      "transliteration": "Fa loc pentru BUCURIE, chiar aCUM.",
+      "category": "Happiness",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Practice saying, I deserve good things.",
+      "romanian": "Exersează să spui, merit lucruri bune.",
+      "transliteration": "Exerseaza sa SPUI, MErit luCRURI buNE.",
+      "category": "Happiness",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Let your worries have their say, briefly.",
+      "romanian": "Lasă grijile să vorbească, pe scurt.",
+      "transliteration": "LaSA GRiJile sa VOBeasca, pe SCURT.",
+      "category": "Happiness",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Go outside, even for ten minutes.",
+      "romanian": "Ieși afară, chiar și zece minute.",
+      "transliteration": "IEsi afara, chiar si ZEce MI nuTE.",
+      "category": "Happiness",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Turn off one notification and breathe.",
+      "romanian": "Oprește o notificare și respiră.",
+      "transliteration": "Opreste o noTIFiCare si resPIra.",
+      "category": "Happiness",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Write one honest sentence in a journal.",
+      "romanian": "Scrie o propoziție sinceră într-un jurnal.",
+      "transliteration": "SCRIE o proPOziTie SINCera inTR-un JU rnal.",
+      "category": "Happiness",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Call it a win when you rest.",
+      "romanian": "Numără ca reușită faptul că te odihnești.",
+      "transliteration": "NuMăra ca reUȘIta faPTul ca te oDIHnești.",
+      "category": "Happiness",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "How much is the shipping cost?",
+      "romanian": "Cât costă livrarea, dacă se poate?",
+      "transliteration": "Kat COSTA LIVRArea, daca se poate?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Can I use a voucher here?",
+      "romanian": "Pot să folosesc un voucher aici?",
+      "transliteration": "POT sa FOLOSESC un VOUcher AICI?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "What brand is this exactly?",
+      "romanian": "Care este marca exactă?",
+      "transliteration": "CARe este MARca EXacta?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Is it cheaper online right now?",
+      "romanian": "E mai ieftin online acum?",
+      "transliteration": "E MAI IEFTIN onLINE ACUM?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Do I get a warranty card?",
+      "romanian": "Primesc și o garanție pe card?",
+      "transliteration": "PRIMesc si o gaRANtie pe CARD?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Do you take returns without tags?",
+      "romanian": "Puteți face schimb fără etichetă?",
+      "transliteration": "PUteți faCE SCHIMB FARA etiCHETa?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "What are the payment options?",
+      "romanian": "Ce opțiuni de plată aveți?",
+      "transliteration": "CE opTIuni de PLAta aVEti?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "What fees apply to transfers?",
+      "romanian": "Ce comisioane se aplică transferurilor?",
+      "transliteration": "Ce comiSIOane se aPLICĂ TRANSferurilor?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Is there a minimum balance?",
+      "romanian": "Există un sold minim?",
+      "transliteration": "EXistă un sold miNIM?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "How fast will this money arrive?",
+      "romanian": "Cât de repede ajung banii?",
+      "transliteration": "Cât de REpeDe aJUNG baNII?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Can I change my PIN here?",
+      "romanian": "Pot schimba codul PIN aici?",
+      "transliteration": "Pot SCHIMBA coDUL PIN aiCI?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I’d like to set up alerts.",
+      "romanian": "Aș vrea să activez alerte pentru cont.",
+      "transliteration": "Aș VREA să aCTIVez aLERte penTRU cont",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Do you offer savings interest?",
+      "romanian": "Oferiți dobândă la economii?",
+      "transliteration": "OFeriți doBÂNDĂ la eCOMii?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "How do I avoid account closure?",
+      "romanian": "Cum evit închiderea contului?",
+      "transliteration": "Cum eVIT înCHIdea rea conTULUI?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I miss you, come back soon",
+      "romanian": "Îmi lipsești, vino înapoi repede",
+      "transliteration": "imi LIPSESti, VINO inaPoi repede",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Let’s turn love into action",
+      "romanian": "Hai să transformăm dragostea în fapte",
+      "transliteration": "HAI sA TRANSformAm dragOSTEA in FAPTE",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Your touch makes everything softer",
+      "romanian": "Atingerea ta face totul mai blând",
+      "transliteration": "aTINGerea ta FACE totul mai BLÂND",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Stay with me, even quietly",
+      "romanian": "Rămâi cu mine, și în liniște",
+      "transliteration": "RAmai cu MINE, si in LINIste",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I choose peace, because of you",
+      "romanian": "Aleg pacea, fiindcă ești tu",
+      "transliteration": "aLEG pacEA, fiinDCA eSti TU",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Tonight, let’s make new memories",
+      "romanian": "Seara asta, facem amintiri noi",
+      "transliteration": "SEara asTA, faCEm aminTIRI NOI",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Your kindness changes my day",
+      "romanian": "Bunătatea ta îmi schimbă ziua",
+      "transliteration": "buNĂtaTEA ta imi SCHIMBĂ ziua",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I need to call right now",
+      "romanian": "Trebuie să sun chiar acum.",
+      "transliteration": "Trebuie sa SUN chiar ACUM.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Help me, I feel faint",
+      "romanian": "Ajută-mă, mi se face leșin.",
+      "transliteration": "AJUTA-ma, mi se FAce LESIN.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "My stomach hurts, suddenly",
+      "romanian": "Mă doare stomacul, deodată.",
+      "transliteration": "Ma DOARE stomacul, deODAta.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I m having severe cramps",
+      "romanian": "Am crampe foarte puternice.",
+      "transliteration": "AM CRAMPE foarte PUTERNICE.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I think I swallowed pills",
+      "romanian": "Cred că am înghițit pastile.",
+      "transliteration": "Cred ca AM ingHITit PAS-tile.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I might be going into shock",
+      "romanian": "Cred că intru în șoc.",
+      "transliteration": "Cred ca INtru in SOC.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "My skin is turning blue",
+      "romanian": "Pielea mea se învinețește.",
+      "transliteration": "PIe-lea MEA se in-VINeteste.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Come sit with me, please",
+      "romanian": "Vino să stai cu mine, te rog.",
+      "transliteration": "vi-no să stai ku mi-ne, te rog.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I love hearing your voice at home",
+      "romanian": "Îmi place să-ți aud vocea acasă.",
+      "transliteration": "imì place să-ti AUD voi-ce-a a-ca-să.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Can we eat together tonight?",
+      "romanian": "Putem să mâncăm împreună seara asta?",
+      "transliteration": "pu-tem să man-căm im-pre-ună se-a-ra as-ta?",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "I’ll do the dishes, you relax",
+      "romanian": "Eu fac vasele, tu te relaxezi.",
+      "transliteration": "e-u fac va-se-le, tu te re-la-xe-zi.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Please wash your hands now",
+      "romanian": "Spală-te pe mâini acum, te rog.",
+      "transliteration": "spa-lă-te pe mA-ini a-kum, te rog.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "The house is cold, close the window",
+      "romanian": "E frig în casă, închide geamul.",
+      "transliteration": "e frig in ca-să, în-chi-de ge-a-mul.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T22:06:12.863288"
+    },
+    {
+      "english": "Let’s light a candle for calm",
+      "romanian": "Hai să aprindem o lumânare, pentru liniște.",
+      "transliteration": "hai să a-prin-dem o lu-mâ-na-re, pen-tru li-niș-te.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T22:06:12.863288"
     }
   ],
-  "last_updated": "2026-11-27T23:20:16.570842"
+  "last_updated": "2026-11-28T22:06:12.863288"
 }
