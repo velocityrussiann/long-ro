@@ -679,7 +679,39 @@
     {
       "category": "Doctor & Pharmacy",
       "date": "2026-11-29"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Creativity",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-01"
     }
   ],
-  "last_updated": "2026-11-29T22:06:42.651916"
+  "last_updated": "2026-12-01T05:39:38.207203"
 }
