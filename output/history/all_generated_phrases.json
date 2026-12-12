@@ -29321,7 +29321,399 @@
       "transliteration": "Azi FOlosesc BANda cu înCLInație.",
       "category": "Sports & Fitness",
       "generated_at": "2026-12-11T07:33:25.731026"
+    },
+    {
+      "english": "Hello, how’s it going with you?",
+      "romanian": "Salut, cum merge la tine?",
+      "transliteration": "sa-LOUT, cum MER-ge la TI-ne?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Great to meet you, I’m curious.",
+      "romanian": "Mă bucur să te cunosc, sunt curios să aflu.",
+      "transliteration": "MA bu-cur să te KU-nosc, sunt CU-ri-os să aflu.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Hi, I’m new here, welcome me.",
+      "romanian": "Bună, sunt nou aici, fii binevenit.",
+      "transliteration": "BU-nă, sunt NOU a-ci-a, fii bi-ne-VEN-it.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Where should we start talking first?",
+      "romanian": "De unde începem să vorbim?",
+      "transliteration": "de UN-de în-CHE-pem să VO-rbim?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Do you know anyone in this group?",
+      "romanian": "Știi pe cineva din grupul acesta?",
+      "transliteration": "ȘtiI pe CI-ne-va din GRU-pul a-ces-ta?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I love your energy, it’s contagious!",
+      "romanian": "Îmi place energia ta, e molipsitoare!",
+      "transliteration": "I-mi pla-ce ENER-gia ta, e mo-LIP-si-toa-re!",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "What’s your favorite thing about Romania?",
+      "romanian": "Care e lucrul tău preferat la România?",
+      "transliteration": "CA-re e LU-crul TĂU pre-fe-RAT la ro-MA-nia?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Success is built by consistency.",
+      "romanian": "Succesul se construiește prin consecvență.",
+      "transliteration": "succesul se construiește prin con-SEVEnță",
+      "category": "Success",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Say yes to the next step.",
+      "romanian": "Spune da următorului pas.",
+      "transliteration": "spune da urMĂtorului pas",
+      "category": "Success",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Trust the process, not the mood.",
+      "romanian": "Ai încredere în proces, nu în dispoziție.",
+      "transliteration": "ai încrede-re în proCES, nu în disPOZIție",
+      "category": "Success",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Move smart, not just fast.",
+      "romanian": "Mergi inteligent, nu doar rapid.",
+      "transliteration": "MERgi inTEliGent, nu DOAR raPID",
+      "category": "Success",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Do the right task, first.",
+      "romanian": "Fă întâi sarcina potrivită.",
+      "transliteration": "fa înTAi sarCINA poTRIVITĂ",
+      "category": "Success",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Keep your standards, stay kind.",
+      "romanian": "Păstrează standardele, rămâi bun cu tine.",
+      "transliteration": "păSTreaZĂ stanDARde-le, rămâi bun cu tiNE",
+      "category": "Success",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Today, choose progress over comfort.",
+      "romanian": "Astăzi, alege progresul în locul confortului.",
+      "transliteration": "AStăzi, alege proGRESul în LOcul conFORtului",
+      "category": "Success",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I can handle the wait, really.",
+      "romanian": "Pot să gestionez așteptarea, chiar.",
+      "transliteration": "Pot sa gestionez ASTEptarea, chiar.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Thanks, I need a steady pace.",
+      "romanian": "Mulțumesc, am nevoie de un ritm liniștit.",
+      "transliteration": "Multumesc, am nevoie de un RITM linistit.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Stay calm, we have time.",
+      "romanian": "Stai calm, avem timp.",
+      "transliteration": "Stai CALM, avem TIMP.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Let’s pause, then continue.",
+      "romanian": "Hai să facem o pauză, apoi continuăm.",
+      "transliteration": "Hai sa facem o pauza, APOI continuam.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I’ll circle back in a bit.",
+      "romanian": "Revin eu puțin mai târziu.",
+      "transliteration": "Revin eu PUȚIN mai TARZIU.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Take your time, I’m listening.",
+      "romanian": "Ia-ți timpul, te ascult.",
+      "transliteration": "Ia-ti TIMPUL, te ASКULT.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "We’ll do it when it’s ready.",
+      "romanian": "O facem când e gata, fără grabă.",
+      "transliteration": "O facem CAND e GATA, fara GRABA.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I choose steady, not perfect.",
+      "romanian": "Aleg starea mea, nu perfecțiunea.",
+      "transliteration": "Aleg STEA-rea mea, nu per-fec-TIU-nea.",
+      "category": "Balance",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Pause. Decide what matters most.",
+      "romanian": "Fac o pauză, apoi aleg ce contează.",
+      "transliteration": "Fac o PAU-za, a-poi ALEG ce CON-tea-za.",
+      "category": "Balance",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Let my mind settle, calmly.",
+      "romanian": "Îmi așez mintea, calm.",
+      "transliteration": "Imi A-șez MIN-tea, calm.",
+      "category": "Balance",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Too fast, I slow my next step.",
+      "romanian": "Dacă e prea repede, încetinesc pasul următor.",
+      "transliteration": "DA-ca e prea RE-pe-de, in-CETi-nesc PA-sul ur-mA-tor.",
+      "category": "Balance",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I give myself room to breathe.",
+      "romanian": "Îmi las loc să respir.",
+      "transliteration": "Imi laS LOC să RE-spir.",
+      "category": "Balance",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Between work and rest, I reset.",
+      "romanian": "Între muncă și odihnă, mă resetez.",
+      "transliteration": "IN-tre mun-ca și O-dih-nă, mă re-SE-tez.",
+      "category": "Balance",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "My boundaries protect my peace.",
+      "romanian": "Limitele mele îmi protejează liniștea.",
+      "transliteration": "LI-mi-te-le me-le imi pro-tejEA-ză li-NIș-tea.",
+      "category": "Balance",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Do you have free cancellation?",
+      "romanian": "Aveți anulare gratuită?",
+      "transliteration": "Aveeți anulare GRATUITĂ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "What are your check-in hours?",
+      "romanian": "Care sunt orele de check-in?",
+      "transliteration": "CARE sunt ORele de CHECK-in?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Is breakfast buffet or set menu?",
+      "romanian": "Micul dejun este tip bufet sau meniu?",
+      "transliteration": "Mic DEJUN este tip BUFET sau MENIU?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Do you have luggage scale service?",
+      "romanian": "Aveți serviciu de cântărire bagajei?",
+      "transliteration": "AVeți serviciu de CÂNTĂRIRE BAGAJei?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Is there a gym on-site?",
+      "romanian": "Există sală de sport la fața locului?",
+      "transliteration": "EXIstă SALĂ de SPORT la FAța LOCULUI?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Do rooms have blackout curtains?",
+      "romanian": "Camerele au draperii opace, blackout?",
+      "transliteration": "CAmerele au draperii OPAce, BLACKout?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Is there a pool or spa?",
+      "romanian": "Aveți piscină sau spa?",
+      "transliteration": "Aveți PISCINĂ sau SPA?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Let’s sync our availability first.",
+      "romanian": "Hai să ne sincronizăm disponibilitatea mai întâi.",
+      "transliteration": "Hai sa ne sincronizam disponibilitatea MAI intai.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I’m aiming for a 10 AM start.",
+      "romanian": "Vreau să începem la 10 dimineața.",
+      "transliteration": "VREAU sa incepem la 10 DIMINEATA.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "What’s your preferred neighborhood to meet?",
+      "romanian": "În ce cartier ți-ar conveni să ne vedem?",
+      "transliteration": "IN ce CARTIER ti-ar CONVENI sa ne VEDEM?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Let’s plan a shorter, direct route.",
+      "romanian": "Hai să alegem un traseu mai scurt și direct.",
+      "transliteration": "Hai sa alegem un TRASEU mai SCURT si DIRECT.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Can we leave earlier than planned?",
+      "romanian": "Putem pleca mai devreme decât am zis?",
+      "transliteration": "PUTEM pleca mai DEVREME decat am ZIS?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I’ll check parking options nearby.",
+      "romanian": "Verific parcarea din apropiere.",
+      "transliteration": "VERIFIC PARCAREA din APROPIERE.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Let’s set a hard deadline for calls.",
+      "romanian": "Hai să stabilim un termen limită pentru apeluri.",
+      "transliteration": "Hai sa stabilim un TERmen LIMIta pentru APELURI.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Can I have it cut in half?",
+      "romanian": "Îmi puteți tăia comanda pe jumătate, vă rog?",
+      "transliteration": "Imi puteti taia comanda pe JUMAta, va ROG?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Is there a house dressing option?",
+      "romanian": "Aveți o variantă de dressing de casă?",
+      "transliteration": "Aveti o VARianta de DRESsing de CASA?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Do you have oat milk available?",
+      "romanian": "Aveți lapte de ovăz?",
+      "transliteration": "Aveti LAPte de OVaz?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Do you serve breakfast all day?",
+      "romanian": "Serviți micul dejun toată ziua?",
+      "transliteration": "SerVIți miCUL deJUN TOATA ziUA?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "What’s the spiciest thing you have?",
+      "romanian": "Care e cel mai picant fel?",
+      "transliteration": "CAre e cel mai PIcant fel?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Could I get it without garlic?",
+      "romanian": "Îmi puteți face fără usturoi, vă rog?",
+      "transliteration": "Imi puteti face FARa USUroi, va ROG?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "Is there a fish dish tonight?",
+      "romanian": "Aveți ceva cu pește în seara asta?",
+      "transliteration": "Aveti CEva cu PESTE in SEa ra aSTA?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I try film nights at home.",
+      "romanian": "Încerc seri de film acasă.",
+      "transliteration": "i TRAI seri de FILM a-ca-să",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I play badminton for fun.",
+      "romanian": "Joc badminton de plăcere.",
+      "transliteration": "JOC BA-din-ton de plă-CER-e",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I go climbing at the gym.",
+      "romanian": "Merg la escaladă la sală.",
+      "transliteration": "MERG la es-ca-LA-dă la SALĂ",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I mend my clothes on weekends.",
+      "romanian": "Îmi repar hainele în weekend.",
+      "transliteration": "î-mi REP-ar hain-e-le în WEEK-end",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I learn magic tricks step by step.",
+      "romanian": "Învăț trucuri de magie, pas cu pas.",
+      "transliteration": "ÎN-văț TRU-cu-ri de MA-jee pas cu PAS",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I make mini desserts for friends.",
+      "romanian": "Fac deserturi mici pentru prieteni.",
+      "transliteration": "FAC de-SER-turi MICi pen-tru PRIE-te-ni",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T07:32:32.551271"
+    },
+    {
+      "english": "I spend time at the flea market.",
+      "romanian": "Petrec timp la târgul de vechituri.",
+      "transliteration": "PE-trec TIMP la TÂrgul de ve-CHI-tu-ri",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T07:32:32.551271"
     }
   ],
-  "last_updated": "2026-12-11T07:33:25.731026"
+  "last_updated": "2026-12-12T07:32:32.551271"
 }
