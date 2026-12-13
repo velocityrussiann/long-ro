@@ -999,7 +999,39 @@
     {
       "category": "Hobbies & Free Time",
       "date": "2026-12-12"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-13"
     }
   ],
-  "last_updated": "2026-12-12T07:32:32.570622"
+  "last_updated": "2026-12-13T05:54:50.803982"
 }
