@@ -30105,7 +30105,399 @@
       "transliteration": "Un-de e con-tro-lo-rul, am ne-voie de aju-tor?",
       "category": "Public Transportation",
       "generated_at": "2026-12-13T05:54:50.782302"
+    },
+    {
+      "english": "Gratitude, even for ordinary days.",
+      "romanian": "Recunosc bucuriile, și în zilele obișnuite.",
+      "transliteration": "Recunosc bucuriile, si in zilele obisnuite.",
+      "category": "Happiness",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Give your mind a gentle break.",
+      "romanian": "Îți dai voie minții să se oprească puțin.",
+      "transliteration": "Iti dai voie mintii sa se opreasca putin.",
+      "category": "Happiness",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Savor one bite, slowly, fully.",
+      "romanian": "Gust o înghițitură, încet, cu atenție.",
+      "transliteration": "Gust o inghititura, incet, cu atentie.",
+      "category": "Happiness",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Say yes to a cozy hour.",
+      "romanian": "Spun da unei ore liniștite, cu confort.",
+      "transliteration": "Spun da unei ore linistite, cu confort.",
+      "category": "Happiness",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Let progress be enough today.",
+      "romanian": "Fac loc pentru progres, chiar și azi.",
+      "transliteration": "Fac loc pentru progres, chiar si azi.",
+      "category": "Happiness",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Do a tiny tidy, feel lighter.",
+      "romanian": "Fac un mic aranjat, și mă simt mai ușor.",
+      "transliteration": "Fac un mic aranjat, si ma simt mai usor.",
+      "category": "Happiness",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Choose one good story, then breathe.",
+      "romanian": "Aleg o poveste bună, apoi respir.",
+      "transliteration": "Aleg o poveste buna, apoi respir.",
+      "category": "Happiness",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I want you, and I mean it.",
+      "romanian": "Te vreau, si chiar o spun.",
+      "transliteration": "Te VREAU, si CHIAR o SPUN.",
+      "category": "Love",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Let me surprise you, just a little.",
+      "romanian": "Lasa-ma sa te surprind, putin.",
+      "transliteration": "LA sa ma sa te SURPRIND, PUTIN.",
+      "category": "Love",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I like how safe you make me.",
+      "romanian": "Imi place cat de sigur ma faci.",
+      "transliteration": "Imi PLACE cat de SIgur ma FACI.",
+      "category": "Love",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Let s laugh together, no pressure.",
+      "romanian": "Sa radem impreuna, fara presiune.",
+      "transliteration": "Sa RADEM impreuna, FARA PRESIUNE.",
+      "category": "Love",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I m yours in every small moment.",
+      "romanian": "Sunt al tau in fiecare clipa mica.",
+      "transliteration": "SUNT al TAU in fiecaRE CLIpa MIca.",
+      "category": "Love",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Do you want a hug right now?",
+      "romanian": "Vrei un imbratisat chiar acum?",
+      "transliteration": "VREI un IMBRATISAT CHIAR acum?",
+      "category": "Love",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I m proud of us for trying.",
+      "romanian": "Sunt mandru de noi ca incercam.",
+      "transliteration": "SUNT MANdru de NOI ca INcercam.",
+      "category": "Love",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I hope, then I take one step.",
+      "romanian": "Sper, apoi fac un singur pas.",
+      "transliteration": "Sper, apOi fac un singur pas.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Hope starts in my body, not thoughts.",
+      "romanian": "Speranța începe în corpul meu, nu în gânduri.",
+      "transliteration": "SperanTa incepe in corpul meu, nu in ganduri.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I say it: it might get better.",
+      "romanian": "O spun: poate se va face mai bine.",
+      "transliteration": "O spun: poate se va face mai bine.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I keep going, even quietly hopeful.",
+      "romanian": "Continui, chiar și cu speranță în șoaptă.",
+      "transliteration": "Continui, chiar si cu speranta in soapta.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I water the good, I ignore weeds.",
+      "romanian": "Ud ce e bun, nu dau atenție buruienilor.",
+      "transliteration": "Ud ce e bun, nu dau atentie buruienilor.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Even today, I allow a good surprise.",
+      "romanian": "Și azi îmi permit o surpriză bună.",
+      "transliteration": "Si azi imi permit o surpriza buna.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I write one wish, then breathe.",
+      "romanian": "Scriu o dorință, apoi respir.",
+      "transliteration": "Scriu o dorinta, apOi respir.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I choose effort over comfort.",
+      "romanian": "Aleg efortul în locul confortului.",
+      "transliteration": "ALEG efortul in LOCUL confortului",
+      "category": "Strength",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "My strength grows with repetition.",
+      "romanian": "Puterea mea crește prin repetiție.",
+      "transliteration": "PUTEREA mea CRESTE prin repeTIȚIE",
+      "category": "Strength",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "One steady action, right now.",
+      "romanian": "O acțiune sigură, chiar acum.",
+      "transliteration": "O aCȚIUne SIguRĂ, chiAR aCUM",
+      "category": "Strength",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I practice calm under pressure.",
+      "romanian": "Exersez calmul sub presiune.",
+      "transliteration": "E XERSEZ caLMul SUB preSIune",
+      "category": "Strength",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I stand tall, shoulders back.",
+      "romanian": "Mă ridic drept, cu umerii pe spate.",
+      "transliteration": "MA RIDIC drept, cu umeRII pe SPATE",
+      "category": "Strength",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I move carefully, then move forward.",
+      "romanian": "Mă mișc atent, apoi merg înainte.",
+      "transliteration": "MA miȘC aTENt, aPOI merg INAINTE",
+      "category": "Strength",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I let the burn pass through.",
+      "romanian": "Las arsura să treacă prin mine.",
+      "transliteration": "LAS arSUra sa TREAcă prin miNE",
+      "category": "Strength",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Can you tell me how to get there?",
+      "romanian": "Puteți să-mi spuneți cum ajung acolo?",
+      "transliteration": "Puteti sa-mi spuneti cum AJUNG acolo?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "How do I get across the bridge?",
+      "romanian": "Cum trec peste pod?",
+      "transliteration": "Cum TREc peste POD?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Which platform does this bus use?",
+      "romanian": "La ce peron oprește acest autobuz?",
+      "transliteration": "La ce PERON opreste ACest autobuz?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Where is the pedestrian entrance?",
+      "romanian": "Unde este intrarea pentru pietoni?",
+      "transliteration": "Unde este INTRarea pentru PIETONI?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Do I go straight, then turn?",
+      "romanian": "Merg drept, apoi fac stânga sau dreapta?",
+      "transliteration": "Merg DREPT, apoi FAC stanga sau dreapta?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "What’s the fastest way on foot?",
+      "romanian": "Care e varianta cea mai rapidă pe jos?",
+      "transliteration": "Care e VARianta CEA mai RAPida pe JOS?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Can I walk this route safely?",
+      "romanian": "Pot merge pe jos pe ruta asta, în siguranță?",
+      "transliteration": "Pot MERge pe JOS pe RUTA asta, in SIGuranta?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Where is the check-in desk, please?",
+      "romanian": "Unde este ghișeul de check-in, vă rog?",
+      "transliteration": "Unde ESTE ghișeul de CHECK-in, va ROG?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I have online check-in, too.",
+      "romanian": "Am și eu check-in online.",
+      "transliteration": "Am și eu CHECK-in oNLINE.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "My boarding time changed, quickly.",
+      "romanian": "S-a schimbat ora de îmbarcare, repede.",
+      "transliteration": "S-a schimbat ORA de Îmbarcare, rePEDE.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Can you scan my passport here?",
+      "romanian": "Puteți să-mi scanați pașaportul aici?",
+      "transliteration": "Pu-teți să-mi SCANați paȘAPOrtul aICI?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Is there a fast lane for security?",
+      "romanian": "Există o bandă rapidă pentru securitate?",
+      "transliteration": "E-xistă O BANDĂ raPIDĂ pentru seCURitate?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Do I remove my belt and shoes?",
+      "romanian": "Trebuie să scot cureaua și pantofii?",
+      "transliteration": "TREbuie să SCOT cuREaua și PANtofii?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Where can I get a SIM card?",
+      "romanian": "De unde pot lua o cartelă SIM?",
+      "transliteration": "De UNDe pot lua o CARtelă SIM?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Can I see the receipt now?",
+      "romanian": "Pot să văd bonul acum?",
+      "transliteration": "Pot se vad BONUL ACUM?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Is there a price match policy?",
+      "romanian": "Aveți politică de potrivire a prețului?",
+      "transliteration": "Aveti POLITICĂ de POTRIVIRE a PREȚULUI?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "What does this cost per unit?",
+      "romanian": "Cât costă pe unitate?",
+      "transliteration": "CAT COSTĂ pe UNItate?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Do you offer free returns?",
+      "romanian": "Oferiți retur gratuit?",
+      "transliteration": "Oferiti RETUR graTUIT?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Is the price negotiable today?",
+      "romanian": "Se poate negocia prețul astăzi?",
+      "transliteration": "Se POATE NEGOcia prețul ASĂZI?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Can I get it in beige?",
+      "romanian": "Îmi puteți da în bej?",
+      "transliteration": "Im puteti da IN BEJ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Does it come with a replacement?",
+      "romanian": "Se oferă piesă de schimb?",
+      "transliteration": "Se OFERĂ PIEsă de SCHIMB?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I pause before I react.",
+      "romanian": "Fac o pauză înainte să reacționez.",
+      "transliteration": "Fac o PAUZĂ înainte să reACȚIONEZ.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "Exhale, and the hurry fades.",
+      "romanian": "Expiră, și graba se stinge.",
+      "transliteration": "EXPI RĂ, și graBA se stinGE.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "My worries can wait, gently.",
+      "romanian": "Îngrijorările mele pot aștepta, cu blândețe.",
+      "transliteration": "ÎNGRIJORĂRILE meLE pot AȘTEPTA, cu BLÂNDEȚE.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I soften my chest, right now.",
+      "romanian": "Îmi înmoaie pieptul chiar acum.",
+      "transliteration": "Îmi ÎNMOAIE pieptul chiar A CUM.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I let my hands rest.",
+      "romanian": "Îmi las mâinile să se liniștească.",
+      "transliteration": "Îmi LAS mâINILE să se LI NIȘTEA SCĂ.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "One gentle thought at a time.",
+      "romanian": "O idee blândă, pe rând.",
+      "transliteration": "O i DEE BLÂNDĂ, pe RÂND.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I speak slower, I breathe deeper.",
+      "romanian": "Vorbește mai încet, respiră mai adânc.",
+      "transliteration": "VO RBEȘTE mai în CEC, RESPI RĂ mai ADÂNC.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T05:33:00.505832"
     }
   ],
-  "last_updated": "2026-12-13T05:54:50.782302"
+  "last_updated": "2026-12-14T05:33:00.505832"
 }
