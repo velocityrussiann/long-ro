@@ -30497,7 +30497,399 @@
       "transliteration": "VO RBEȘTE mai în CEC, RESPI RĂ mai ADÂNC.",
       "category": "Inner Peace",
       "generated_at": "2026-12-14T05:33:00.505832"
+    },
+    {
+      "english": "I think I need a urine test.",
+      "romanian": "Cred ca am nevoie de o analiza de urina.",
+      "transliteration": "Cred ca am NEvoie de o aNAliza de U RINA.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "My prescription says take it twice daily.",
+      "romanian": "Reteta spune sa o iau de doua ori pe zi.",
+      "transliteration": "ReTETA spuNE sa o iau de douA O R I pe zi.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Can you check my medication interactions?",
+      "romanian": "Puteti verifica interactiunile dintre medicamentele mele?",
+      "transliteration": "Pu te ti ve r i FICA in te RacTIu ni le din tre me DI ca men te le me le?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Do I need this medication with food?",
+      "romanian": "Trebuie s-o iau cu mancare?",
+      "transliteration": "TREbuie s-o I AU cu MANca re?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I need the dosage instructions, please.",
+      "romanian": "Imi puteti spune doza exacta, va rog?",
+      "transliteration": "i mi pu te ti SPUNe doza E XACTA, va rog?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Is this medicine for pain or fever?",
+      "romanian": "Acesta e pentru durere sau pentru febra?",
+      "transliteration": "A CES ta e pen tru du re RE sau pen tru FE bra?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I have swelling in my face.",
+      "romanian": "Am umflaturi pe fata.",
+      "transliteration": "Am um FLATuri pe FA ta.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I forgive you, but we rebuild slowly.",
+      "romanian": "Iertarea mea nu șterge trecutul, o reconstruim încet.",
+      "transliteration": "i ertarea mea nu sterge trecutul, o reconstruim incet",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I’m letting go of the anger.",
+      "romanian": "Renunț la furia asta, nu mă mai ține.",
+      "transliteration": "renunt la furia asta, nu ma mai tine",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Let’s be kind, not harsh now.",
+      "romanian": "Să fim blânzi unul cu celălalt, nu aspri acum.",
+      "transliteration": "sa fim blanzi unul cu celalalt, nu aspri acum",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I hear you, and I’m softening.",
+      "romanian": "Te aud, și simt cum mi se înmoaie inima.",
+      "transliteration": "te aud, si simt cum mi se inmoaie inima",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I won’t hold this over your head.",
+      "romanian": "Nu o să-ți folosesc asta împotriva ta.",
+      "transliteration": "nu o sa ti folosesc asta impotriva ta",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "We can try again, with care.",
+      "romanian": "Putem încerca din nou, cu grijă.",
+      "transliteration": "putem incerca din nou, cu grija",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I forgive you for my own freedom.",
+      "romanian": "Iertarea e pentru liniștea mea, nu pentru tine.",
+      "transliteration": "iertarea e pentru linistea mea, nu pentru tine",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I did it, and it feels amazing.",
+      "romanian": "Am reușit, și se simte minunat.",
+      "transliteration": "Am REUȘIT, și se SIMTE miNUNAt.",
+      "category": "Joy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "My heart is full, no explanation needed.",
+      "romanian": "Inima mea e plină, fără explicații.",
+      "transliteration": "I NA ma e PLINĂ, FĂRĂ ex pli CA ții.",
+      "category": "Joy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I got a hug and I relaxed instantly.",
+      "romanian": "Am primit un îmbrățișare, și m-am liniștit imediat.",
+      "transliteration": "Am PRI mit un IM bră țI șare, și m-am li NIȘtit i MEdiat.",
+      "category": "Joy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "The silence feels kind tonight.",
+      "romanian": "Tăcerea se simte blândă în seara asta.",
+      "transliteration": "TĂ cerea se SIMte BLÂNDĂ în se aRA a stA.",
+      "category": "Joy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I found time for myself today.",
+      "romanian": "Am găsit timp pentru mine azi.",
+      "transliteration": "Am GĂ SIT timp pen TRU mi ne aZİ.",
+      "category": "Joy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "My coffee did not just taste good, wow.",
+      "romanian": "Cafeaua a fost cu totul altceva, azi.",
+      "transliteration": "CA fea ua a fost cu TỌTUL ALTC'eva, aZİ.",
+      "category": "Joy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I stepped out, and my mood lifted.",
+      "romanian": "Am ieșit afară, și mi s-a ridicat starea.",
+      "transliteration": "Am IE șit aFĂ RĂ, și mi s-a Rİdi cat stA rea.",
+      "category": "Joy",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I can talk now, go ahead.",
+      "romanian": "Pot vorbi acum, spune.",
+      "transliteration": "Pot vbri acum, spune.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Call me after your meeting ends.",
+      "romanian": "Sună-mă după ce se termină ședința ta.",
+      "transliteration": "Sună-mă după ce se termină ședința ta.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I’m texting, please read when you can.",
+      "romanian": "Îți trimit mesaj, te rog să-l citești când poți.",
+      "transliteration": "I-ti trimit mesaj, te rog să-l citești când poți.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I’ll be with you in ten minutes.",
+      "romanian": "Te ajung în zece minute.",
+      "transliteration": "Te ajung in zece minute.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Can you send a quick screenshot?",
+      "romanian": "Poți să-mi trimiți o captură de ecran, rapid?",
+      "transliteration": "Poți să-mi trimiți o captura de ecran, rapid?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I need to reach you urgently.",
+      "romanian": "Trebuie să te contactez urgent.",
+      "transliteration": "Trebuie să te contactez urgent.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Please call me when you’re on your way.",
+      "romanian": "Te rog sună-mă când pleci spre aici.",
+      "transliteration": "Te rog sună-mă când pleci spre aici.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Choose one dialogue goal for today",
+      "romanian": "Alege un singur obiectiv de conversație azi.",
+      "transliteration": "Alege un singur OBiectiv de conversație AZi.",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Meet Romanian at your next appointment",
+      "romanian": "Folosește româna la următoarea programare, pe scurt.",
+      "transliteration": "FoLOSEște româna la URmătoarea proGRAMare, pe SCURt.",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Write one line, then send it",
+      "romanian": "Scrie o propoziție, apoi trimite mesajul.",
+      "transliteration": "SCRIE o propoZIție, Apoi TRIMite meSAjul.",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Say it slowly, sound confident anyway",
+      "romanian": "Vorbește mai încet, dar cu încredere.",
+      "transliteration": "VorBEște mai INcet, dar cu înCREdere.",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Keep a pocket phrase for urgency",
+      "romanian": "Ține o frază scurtă pregătită pentru urgențe.",
+      "transliteration": "ȚiNE o FRAZă scurtă preGAtită pentru URgențe.",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "After learning, repeat without looking",
+      "romanian": "După ce înveți, repetă fără să te uiți.",
+      "transliteration": "După ce ÎNveți, rePEtă FĂră să te UIți.",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Turn your doubts into a question",
+      "romanian": "Când te îndoiești, întreabă te ceva clar.",
+      "transliteration": "Când te ÎNdoiești, înTREabă-te ceva clar.",
+      "category": "Motivation",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Make it yours, not borrowed.",
+      "romanian": "Fă-l al tău, nu împrumutat.",
+      "transliteration": "Fă-l AL tău, nu ÎMPRUMUTAT.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Start with a question, not a plan.",
+      "romanian": "Începe cu o întrebare, nu cu un plan.",
+      "transliteration": "ÎnCEPE cu O înTREBARE, nu cu un PLAN.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Give yourself fifteen minutes, then stop.",
+      "romanian": "Dă-ți cincisprezece minute, apoi te oprești.",
+      "transliteration": "Dă-ți CINcispreZece MI-nute, aPoI te oPREȘTI.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Try writing sideways, with wild metaphors.",
+      "romanian": "Scrie strâmb, cu metafore îndrăznețe.",
+      "transliteration": "SCRIE STRÂMB, cu meTAfore ÎNdrăznețe.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Change one word, feel the shift.",
+      "romanian": "Schimbă un singur cuvânt, simte schimbarea.",
+      "transliteration": "SCHIMBĂ un SINGUR cuVÂNT, SIMte ȘCHIMBArea.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Steal time, not just ideas.",
+      "romanian": "Fură timp, nu doar idei.",
+      "transliteration": "FU-RĂ TIMP, nu doar I-dei.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Describe the scene like a filmmaker.",
+      "romanian": "Descrie scena ca un regizor.",
+      "transliteration": "De-SCRIE SCENA ca un reGIzor.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "What makes you feel truly cherished?",
+      "romanian": "Ce te face sa te simti cu adevarat iubita?",
+      "transliteration": "Ce te face sa te SIMTI cu adevarat iuBITa?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Let me make the next move.",
+      "romanian": "Lasa-ma sa fac eu pasul urmator.",
+      "transliteration": "LA sa-ma sa FAC eu paSul urMĂTor",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I want to see you in person.",
+      "romanian": "Vreau sa te vad fata in fata.",
+      "transliteration": "VREau sa te VAD faTA-n FAta",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Can I hold your hand tonight?",
+      "romanian": "Pot sa-ti tin mana in seara asta?",
+      "transliteration": "PoT sa-ti TIN maNA in seARa aAS-ta?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "You make small moments feel big.",
+      "romanian": "Tu faci momentele mici sa para mari.",
+      "transliteration": "Tu faCI moMENtele miCI sa paRA maRI",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Tell me what you’re excited about.",
+      "romanian": "Spune-mi ce te entuziasmeaza acum.",
+      "transliteration": "SPuNe-mi ce te enTuZiasmeaZA aCum",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I like your attention to details.",
+      "romanian": "Imi place atentia ta la detalii.",
+      "transliteration": "Imi plaCE aTENtia ta la deTALii",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Choose peace over being right",
+      "romanian": "Alege pacea în loc să ai dreptate.",
+      "transliteration": "A-lege PA-cea in loc sa ai drep-ta-tea.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Pause before you answer, please",
+      "romanian": "Fă o pauză înainte să răspunzi, te rog.",
+      "transliteration": "Fa o pau-za inainte sa ra-spon-zi, te rog.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Let facts lead, feelings follow",
+      "romanian": "Lasă faptele să conducă, emoțiile să urmeze.",
+      "transliteration": "La-sa fa-pte-le sa con-du-ca, e-mo-tii-le sa ur-me-ze.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Speak with kindness, even firmly",
+      "romanian": "Vorbește cu bunătate, chiar și când ești ferm.",
+      "transliteration": "Vor-beș-te cu bu-nă-ta-te, chiar si cand ești ferm.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Real change starts with one small habit",
+      "romanian": "Schimbarea reală începe cu un singur obicei mic.",
+      "transliteration": "Schi-mba-rea re-a-la ince-pe cu un sin-gur o-bi-cei mic.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Trust your pace, not the crowd",
+      "romanian": "Ai încredere în ritmul tău, nu în al mulțimii.",
+      "transliteration": "Ai in-cre-de-re in rit-mul tau, nu in al mul-ti-mi-ii.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "Ask, then act on the answer",
+      "romanian": "Întreabă, apoi acționează pe baza răspunsului.",
+      "transliteration": "In-tre-a-ba, a-poi ac-țio-ne-a-za pe ba-za rap-sun-su-lui.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T11:57:08.624831"
     }
   ],
-  "last_updated": "2026-12-14T05:33:00.505832"
+  "last_updated": "2026-12-15T11:57:08.624831"
 }
