@@ -31281,7 +31281,399 @@
       "transliteration": "FAC o PAUZĂ scurtă, cu ceva de RONȚĂIT.",
       "category": "Daily Routine",
       "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "What kind of weather are we having?",
+      "romanian": "Ce fel de vreme avem azi?",
+      "transliteration": "Ce fel de vreme avem AZI?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Do you feel the rain in the air?",
+      "romanian": "Simți că o să vină ploaia?",
+      "transliteration": "Simti ca o sa VIa ploaia?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "My nose says it might snow later.",
+      "romanian": "Parcă miroase a zăpadă mai târziu.",
+      "transliteration": "Parca MIROASE a zapada mai TARZIU.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Is the sky clearing over there?",
+      "romanian": "Se mai limpezeste cerul la voi?",
+      "transliteration": "Se mai LIMPEZeste cerul la VOI?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "The air feels heavy, doesn’t it?",
+      "romanian": "Aerul pare greu, nu-i așa?",
+      "transliteration": "Aerul PARE greu, nu-i AȘA?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I can see my breath outside.",
+      "romanian": "Se vede aburul când respir afară.",
+      "transliteration": "Se VEDE aburul cand respir AFARA.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "How’s the temperature where you stand?",
+      "romanian": "Cât de cald sau de rece e pe aici?",
+      "transliteration": "CAT de CALD sau de RECE e pe AICI?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I feel restless, I need movement.",
+      "romanian": "Mă simt neliniștit, am nevoie să mă mișc.",
+      "transliteration": "Ma SIMT neLINIStit, am NEVOIE sa ma MIsc",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I’m okay, just a little fragile.",
+      "romanian": "Sunt bine, doar un pic fragil.",
+      "transliteration": "Sunt biNE, doar un pic FRAgil",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I’m hurt, and I deserve care.",
+      "romanian": "Sunt rănit, și merit grijă.",
+      "transliteration": "Sunt RAнит, si MErit grija",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "My confidence is building, step by step.",
+      "romanian": "Încrederea mea crește, pas cu pas.",
+      "transliteration": "Increderea MEA creSTE, pas CU pas",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Grief comes in waves today.",
+      "romanian": "Doliul vine în valuri azi.",
+      "transliteration": "DoLiul VIne in VA_luri azi",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I feel irritated, so I’ll slow down.",
+      "romanian": "Sunt iritat, așa că încetinesc.",
+      "transliteration": "Sunt iRItaт, așa ca inCETinesc",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I’m overwhelmed by messages, I need quiet.",
+      "romanian": "Sunt copleșit de mesaje, am nevoie de liniște.",
+      "transliteration": "Sunt coPLEșit de MEsaJe, am NEvoie de LIniște",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Let your tongue unclench, quietly",
+      "romanian": "Lasă-ți limba să se relaxeze, liniștit",
+      "transliteration": "laSĂ-ți LIMba să se reLAxeze, liNIStit",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Feel your breath turn into calm",
+      "romanian": "Simte cum respirația devine calm",
+      "transliteration": "SIme cum resPIrația deVINE calm",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Name the moment as it is",
+      "romanian": "Spune, în gând, ce se întâmplă acum",
+      "transliteration": "SPUne, în gând, ce se înTÂmplă aCUM",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Notice how your eyes feel right now",
+      "romanian": "Observă cum se simt ochii tăi acum",
+      "transliteration": "obSERvă cum se SIMT oCHii tăi aCUM",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Unclog your thoughts, just observing",
+      "romanian": "Lasă gândurile să se așeze, doar observând",
+      "transliteration": "laSĂ gânduRILE să se așEze, doar obSERvând",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Soften your hands, one small degree",
+      "romanian": "Înmuiă-ți palmele cu un pic de blândețe",
+      "transliteration": "ÎNmuiă-ți PAmlELe cu un pic de BLÂndețe",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Relax your throat, swallow if needed",
+      "romanian": "Relaxază-ți gâtul, înghite dacă ai nevoie",
+      "transliteration": "reLAxează-ți gÂtul, îNghițe DACă ai neVOie",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "When it breaks, I repair and go.",
+      "romanian": "Când se strică, îl repar și merg mai departe.",
+      "transliteration": "Când se STRICĂ, îl REPAr și MERG mai departe.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I keep showing up for myself.",
+      "romanian": "Mă prezint din nou pentru mine, pur și simplu.",
+      "transliteration": "Mă PREZINT din nou pentru MINE, pur și simplu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I keep my hands moving, not my doubts.",
+      "romanian": "Îmi țin mâinile în mișcare, nu îndoielile.",
+      "transliteration": "Îmi ȚIN mâinile în MIȘCARE, nu ÎNDOIELILE.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I breathe, reset, and continue anyway.",
+      "romanian": "Respir, mă resetez și continui oricum.",
+      "transliteration": "RESPIR, mă RESETez și CONTINUi ORICUM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I take the next step right now.",
+      "romanian": "Fac următorul pas chiar acum.",
+      "transliteration": "FAC următorul PAS chiar ACUM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I learn from the miss, then adjust.",
+      "romanian": "Învăț din greșeală, apoi ajustez.",
+      "transliteration": "Învăț din GREȘEAla, apoi AJUSTEZ.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Even my “no” becomes a “next.”",
+      "romanian": "Și când zic nu, tot găsesc un următor lucru.",
+      "transliteration": "Și când ZIC nu, tot GĂSESC un URMĂTOR lucru.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I celebrate effort, not just results.",
+      "romanian": "Sărbătoresc efortul, nu doar rezultatele.",
+      "transliteration": "SaRbaToresc eFORTUL, nu DOAR reZUltatele.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I speak up when something matters.",
+      "romanian": "VorbesC atunci când contează.",
+      "transliteration": "Vorbesc aTUNCI când CONteaza.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I choose progress over perfect timing.",
+      "romanian": "Aleg creșterea, nu momentul perfect.",
+      "transliteration": "Aleg creSTErea, nu moMENTUL perFECT.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I reduce one distraction today.",
+      "romanian": "Elimin o singură distragere azi.",
+      "transliteration": "EliMInez o SINguRa disTracție aZI.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I keep a tiny journal, daily.",
+      "romanian": "Țin un jurnal mic, în fiecare zi.",
+      "transliteration": "Tin un JU rnaL mic, in fiEcare zi.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I stretch my limits, step by step.",
+      "romanian": "Îmi întind limitele, pas cu pas.",
+      "transliteration": "Im inTINd limiTEle, pas cu pas.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I practice gratitude in short bursts.",
+      "romanian": "Exersez recunoștința, pe bucăți scurte.",
+      "transliteration": "Exersez reCUNostiINta, pe bucaTI scURte.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Write one sentence you believe.",
+      "romanian": "Scrie o singură propoziție în care crezi.",
+      "transliteration": "SKrie o SINgură propoziȚIE în care crezi",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Tidy your desk for ten minutes.",
+      "romanian": "Strânge-ți biroul zece minute, apoi te oprești.",
+      "transliteration": "STRÂNge-ți biROUl zece MI nute, APoi te oPREȘti",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Choose one habit trigger, today.",
+      "romanian": "Alege un declanșator pentru un obicei, azi.",
+      "transliteration": "Alege un deCLANșator pentru un oBIcei, aZI",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Make your bed, no drama.",
+      "romanian": "Așază patul, fără explicații, fără scuze.",
+      "transliteration": "AȘAza patul, FĂRĂ exPLIcații, FĂRĂ SCUze",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Say thank you, then leave.",
+      "romanian": "Spune mulțumesc, apoi pleacă mai departe.",
+      "transliteration": "SPUne mULțumesc, aPOi pleacă mai dePARte",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Journal one win before sleep.",
+      "romanian": "Notează o victorie înainte să adormi.",
+      "transliteration": "NOtează o vicTORie înaINte să aDORmi",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Break the task into one step.",
+      "romanian": "Împarte treaba în pași, fă doar primul acum.",
+      "transliteration": "Împarte treaBA în PAȘi, FA doar PRI mul aCUM",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Keep going, even softly today.",
+      "romanian": "Continuă, chiar și încet azi.",
+      "transliteration": "kuntiNUA, chiar si inCet AZi",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Let your breath choose your next move.",
+      "romanian": "Lasă respirația să îți aleagă următorul pas.",
+      "transliteration": "laSA resPiRația sĂ-ti aLeaGĂ urMĂtorul pas",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Choose action, not just motivation.",
+      "romanian": "Alege acțiunea, nu doar motivația.",
+      "transliteration": "aLeaGE acTIuNEA, nu doar moTiVAția",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Text one person, start real connection.",
+      "romanian": "Trimite un mesaj, pornește o legătură reală.",
+      "transliteration": "triMITE un meSAJ, porNEȘTE o leGĂtuRĂ reALĂ",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Turn one idea into a tiny plan.",
+      "romanian": "Transformă o idee într un plan mic.",
+      "transliteration": "transFORmĂ o iDEE intr-un plan mic",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Borrow courage from a kind memory.",
+      "romanian": "Împrumută curaj dintr o amintire bună.",
+      "transliteration": "imprUMUtĂ cuRAJ dintr-o aMinTiRE buNĂ",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Your future starts with tonight’s focus.",
+      "romanian": "Viitorul tău începe cu focusul de azi noapte.",
+      "transliteration": "viItoRul tĂu inCEPE cu FOcusul de aZI noapTE",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I need a new workout routine",
+      "romanian": "Am nevoie de o rutină nouă de antrenament.",
+      "transliteration": "Am nevoie de o RUTINA noua de ANtrenament.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "What time is the spin class?",
+      "romanian": "La ce oră e clasa de spin?",
+      "transliteration": "La ce ORA e CLASA de SPIN?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Can we work on my balance?",
+      "romanian": "Putem lucra la echilibrul meu?",
+      "transliteration": "PUtem LUCra la eCHiLIBru meu?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I want to increase my mobility",
+      "romanian": "Vreau să-mi cresc mobilitatea.",
+      "transliteration": "Vreau sa-mi CRESC moBILiTATEA.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "I feel dizzy after intervals",
+      "romanian": "Îmi vine să leșin după intervale.",
+      "transliteration": "Im VIne sa LESin DUPA INterVAle.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "Please adjust the resistance for me",
+      "romanian": "Poți să-mi ajustezi rezistența, te rog?",
+      "transliteration": "Poți sa-mi AJustezi reZIstența, te ROG?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T22:35:16.690808"
+    },
+    {
+      "english": "How do I breathe during lifting?",
+      "romanian": "Cum respir când ridic greutăți?",
+      "transliteration": "Cum reSPIR cand RIDIC GREUtați?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T22:35:16.690808"
     }
   ],
-  "last_updated": "2026-12-16T07:22:06.441607"
+  "last_updated": "2026-12-16T22:35:16.690808"
 }
