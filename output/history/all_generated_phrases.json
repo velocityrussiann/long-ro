@@ -30889,7 +30889,399 @@
       "transliteration": "In-tre-a-ba, a-poi ac-țio-ne-a-za pe ba-za rap-sun-su-lui.",
       "category": "Wisdom",
       "generated_at": "2026-12-15T11:57:08.624831"
+    },
+    {
+      "english": "I can handle this, one step.",
+      "romanian": "Pot să fac față, un pas o dată.",
+      "transliteration": "Pot sa fac fata, un pas o data.",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I belong here, right now.",
+      "romanian": "Contează că sunt aici, acum.",
+      "transliteration": "Conta ca sunt aici, acum.",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I trust my judgment today.",
+      "romanian": "Îmi încredințez decizia mea de azi.",
+      "transliteration": "Im incredintez decizia mea de azi.",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I don’t chase approval anymore.",
+      "romanian": "Nu mai alerg după aprobări.",
+      "transliteration": "Nu mai alerg dupa aprobari.",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I can ask for help confidently.",
+      "romanian": "Pot să cer ajutor, cu încredere.",
+      "transliteration": "Pot sa cer ajutor, cu incredere.",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I’ll speak up, calmly and clearly.",
+      "romanian": "Spun ce gândesc, calm și clar.",
+      "transliteration": "Spun ce gandesc, calm si clar.",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Mistakes are part of learning.",
+      "romanian": "Greșelile fac parte din învățare.",
+      "transliteration": "Greselile fac parte din invatare.",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Can I get a cinnamon latte?",
+      "romanian": "Pot să iau un latte cu scorțișoară?",
+      "transliteration": "Pot sa iau un LAT-te cu scor-TISH-oA-ra?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "How fresh is the bread today?",
+      "romanian": "Cât de proaspăt e pâinea azi?",
+      "transliteration": "Cat de proASpat e PAI-ne-a AZI?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Do you have almond cake slices?",
+      "romanian": "Aveți felii de tort cu migdale?",
+      "transliteration": "A-ve-ti fe-lii de tort cu miGDA-le?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Is there a strawberry tart right now?",
+      "romanian": "Aveți o tartă cu căpșuni acum?",
+      "transliteration": "A-ve-ti o TAR-ta cu CAP-suni a-kum?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Can I sit here for ten minutes?",
+      "romanian": "Pot să stau aici zece minute, te rog?",
+      "transliteration": "Pot sa STAU a-i-ci ZE-ce MI-nu-te, te ROG?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Do you have hot tea and honey?",
+      "romanian": "Aveți ceai fierbinte și miere?",
+      "transliteration": "A-ve-ti ceAI FIER-bin-te si miE-re?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "What’s your most buttery pastry?",
+      "romanian": "Care e patiseria voastră cea mai untoasă?",
+      "transliteration": "CA-re e pa-ti-SE-ri-a vo-as-tra CEA mai UN-toA-sa?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Today I do it on purpose.",
+      "romanian": "Astăzi fac asta cu intenție.",
+      "transliteration": "AS-tazi FAC a-sta cu in-TEN-tie.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "My purpose is service, not status.",
+      "romanian": "Scopul meu e slujirea, nu statutul.",
+      "transliteration": "SCO-pul MEU e slu-JI-re-a, nu STA-tusul.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I choose meaning over noise.",
+      "romanian": "Aleg sensul, nu zgomotul.",
+      "transliteration": "A-LEG sen-sul, nu zgo-MO-tul.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I show up, even quietly.",
+      "romanian": "Mă prezint, chiar și în liniște.",
+      "transliteration": "ma PREZ-int, CHI-ar și în LINIȘ-te.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "My purpose needs my hands, now.",
+      "romanian": "Scopul meu are nevoie de mâinile mele, acum.",
+      "transliteration": "SCO-pul MEU a-re NE-voie de MÂi-ni-le me-le, a-KUM.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I make time for what matters most.",
+      "romanian": "Fac loc timpului pentru ce contează cel mai mult.",
+      "transliteration": "FAC loc TIM-pu-lui pen-tru ce CON-tea-ză cel mai MULt.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I forgive myself and keep going.",
+      "romanian": "Îmi iert greșelile și continui.",
+      "transliteration": "ÎMI IERT GRe-și-e-lie și con-TI-nui.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I can go first, even unsure.",
+      "romanian": "Pot să fac primul pas, chiar dacă mi-e teamă de rezultat.",
+      "transliteration": "Pot sa fac PRIMUL pas, chiar daca mi-e TEAMA de rezultat.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I act now, not later.",
+      "romanian": "Acum iau măsuri, nu mai târziu.",
+      "transliteration": "AcuM iau MASURI, nu mai TARZIU.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I admit it, and I continue.",
+      "romanian": "Recunosc ce simt, și merg mai departe.",
+      "transliteration": "ReCUNOSC ce SIMT, si MERG mai dePARTE.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I can take the awkward truth.",
+      "romanian": "Pot să spun adevărul, chiar dacă e incomod.",
+      "transliteration": "Pot sa SPUN adeVARUL, chiar daca e INcomod.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I won’t hide, I’ll be honest.",
+      "romanian": "Nu mai ascund, spun direct ce e important.",
+      "transliteration": "Nu mai ASConD, spun diRECT ce e imPORtant.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I’ll face my mistake and fix it.",
+      "romanian": "Înfrunt greșeala, apoi o repar.",
+      "transliteration": "InFRUNt GREseala, aP OI o REPar.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I say what I mean, respectfully.",
+      "romanian": "Spun ce gândesc, cu respect, fără să mă scuzați.",
+      "transliteration": "SPUN ce GANdesc, cu RESpect, fara sa MA scuzEz.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "You show up, that means everything.",
+      "romanian": "Faptul că apari când contează, pentru mine înseamnă totul.",
+      "transliteration": "Faptul ca apari cand conteaza, pentru mine inseamna TOTUL.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I’m grateful for your steady care.",
+      "romanian": "Îți sunt recunoscător pentru grija ta constantă.",
+      "transliteration": "Iti sunt recunoscator pentru GRiJa ta CONSTANTa.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Thanks for being my safe person.",
+      "romanian": "Mulțumesc că ești persoana mea sigură.",
+      "transliteration": "Multumesc ca esti perSoaNa mea SIguRA.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Let’s keep our bond strong.",
+      "romanian": "Hai să ne ținem legătura strânsă.",
+      "transliteration": "Hai sa ne tiNEm leGAtuRa STRANsa.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "When I’m stuck, you get it.",
+      "romanian": "Când mă blochez, mă înțelegi imediat.",
+      "transliteration": "Cand ma BLOChez, ma inteLeGi imeDIat.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Your texts brighten my whole day.",
+      "romanian": "Mesajele tale îmi luminează toată ziua.",
+      "transliteration": "MeSAjeLe taLE imi luMiNeAza TOaTA ZIua.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I can count on you, always.",
+      "romanian": "Pot să mă bazez pe tine, mereu.",
+      "transliteration": "Pot sa ma BAZEz pe TIne, MEReu.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I got a reservation, thank you.",
+      "romanian": "Am făcut o rezervare, mulțumesc.",
+      "transliteration": "am FACUT o reZERVare, MULțumesc.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Happy holidays, hope you enjoy it!",
+      "romanian": "Sărbători fericite, sper să vă bucurați!",
+      "transliteration": "saRBATori FEricite, sper sa va bucuRATI!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Where can I buy a gift card?",
+      "romanian": "Unde pot să cumpăr un card cadou?",
+      "transliteration": "UNde pot sa cumPAR un card caDOU?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I brought homemade jam for breakfast.",
+      "romanian": "Am adus dulceață de casă pentru dimineață.",
+      "transliteration": "am ADus dulCEAță de caSĂ penTRU diMINEață.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Do you want dessert or fruit first?",
+      "romanian": "Vrei desertul sau fructele mai întâi?",
+      "transliteration": "VREI deSERTul SAU frucTEle mai INtai?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "This toast is for your team.",
+      "romanian": "Toastul ăsta e pentru echipa voastră.",
+      "transliteration": "TOASTul Asta e penTRU eCHIPA VOasTRĂ.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Can we move the party inside?",
+      "romanian": "Putem muta petrecerea înăuntru?",
+      "transliteration": "puTEM MUta peTREceRea inAU ntru?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I need to submit my timesheet.",
+      "romanian": "Trebuie să depun pontajul.",
+      "transliteration": "TrebuiE sa depun ponTAjul.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Who handles approvals for expenses?",
+      "romanian": "Cine aprobă cheltuielile aici?",
+      "transliteration": "CIne aPROba chelTUielile aICI?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Can you print the shipping label?",
+      "romanian": "Poți să printezi eticheta de expediere?",
+      "transliteration": "Poți sa PRI n tezi eTIcheta de expeDIere?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I’ll be on the floor today.",
+      "romanian": "Sunt pe teren azi, în față.",
+      "transliteration": "Sunt pe TEren aZI, in FAta.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Could you reschedule my interview?",
+      "romanian": "Poți să reprogramzi interviul meu?",
+      "transliteration": "Poți sa repROgraMezi inTERviul meu?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Let's check the meeting notes.",
+      "romanian": "Haide să trecem prin notițele de la ședință.",
+      "transliteration": "HAide sa TREcem prin noTIțele de la sheDINta.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "Please archive last month’s invoices.",
+      "romanian": "Te rog, arhivează facturile de luna trecută.",
+      "transliteration": "Te ROG, arHIveaza facTU rile de luNA treCUta.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I drink warm water, then coffee later.",
+      "romanian": "Beau apă caldă, apoi cafeaua mai târziu.",
+      "transliteration": "Beau APĂ caldă, apoi cafeaua mai TÂRZIU.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I shave or trim, quick and easy.",
+      "romanian": "Mă rad sau îmi tund barba, repede.",
+      "transliteration": "MĂ rad sau îmi TUND barba, REPEDE.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I comb my hair, then hair spray.",
+      "romanian": "Îmi pieptăn părul, apoi dau cu fixativ.",
+      "transliteration": "Îmi PIEPTĂN părul, apoi dau cu FIXATIV.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I choose my outfit, matching the weather.",
+      "romanian": "Aleg ținuta, potrivită cu vremea de azi.",
+      "transliteration": "ALeg ținuta, potrivită cu VREMEA de azi.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I take my keys, wallet, and bus card.",
+      "romanian": "Ia ușor, iau cheile, portofelul și cardul de transport.",
+      "transliteration": "IAu ușor, iau CHEILE, portofelul și CARDUL de transport.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "On the way, I listen to podcasts.",
+      "romanian": "Pe drum, ascult un podcast.",
+      "transliteration": "Pe DRUM, AScult un podCAST.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:22:06.441607"
+    },
+    {
+      "english": "I stop for a small snack break.",
+      "romanian": "Fac o pauză scurtă, cu ceva de ronțăit.",
+      "transliteration": "FAC o PAUZĂ scurtă, cu ceva de RONȚĂIT.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:22:06.441607"
     }
   ],
-  "last_updated": "2026-12-15T11:57:08.624831"
+  "last_updated": "2026-12-16T07:22:06.441607"
 }
