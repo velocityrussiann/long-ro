@@ -1191,7 +1191,39 @@
     {
       "category": "Hotel & Accommodation",
       "date": "2026-12-17"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-18"
     }
   ],
-  "last_updated": "2026-12-17T19:39:34.044595"
+  "last_updated": "2026-12-18T22:52:07.878492"
 }
