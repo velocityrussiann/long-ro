@@ -32457,7 +32457,399 @@
       "transliteration": "Nu-i PUneți NI mic in GU RĂ.",
       "category": "Emergency & Health",
       "generated_at": "2026-12-18T22:52:07.850519"
+    },
+    {
+      "english": "Family first, always at home",
+      "romanian": "Familia pe primul loc, mereu acasă.",
+      "transliteration": "Familia PE primul loc, mereu acasa.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Let me help you unpack",
+      "romanian": "Hai, te ajut să despachetezi.",
+      "transliteration": "Hai, te AJUT sa DESpachetezi.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Can we set up the play corner?",
+      "romanian": "Putem amenaja colțul de joacă?",
+      "transliteration": "Putem AMENaja colțul de joACA?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Please hang the coats up",
+      "romanian": "Te rog, agăță paltoanele în cuier.",
+      "transliteration": "Te ROG, agață PALtoanele in CUIer.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "I’m making pancakes this Sunday morning",
+      "romanian": "Duminică dimineața fac clătite.",
+      "transliteration": "Duminica DIMineața FAC CLATite.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "We’ll tidy up in ten minutes",
+      "romanian": "Strângem totul în zece minute.",
+      "transliteration": "STRANGem totul in ZEce MINute.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Did you refill the soap dispenser?",
+      "romanian": "Ai completat săpunul din dozator?",
+      "transliteration": "Ai COMpletat SApunul din DOzator?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Who do they honor during it?",
+      "romanian": "Pe cine onorează în timpul ei?",
+      "transliteration": "Pe cine onoreaza in timpul ei?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "How do you learn the proper moves?",
+      "romanian": "Cum înveți mișcările potrivite?",
+      "transliteration": "Cum INveti miscarile potrivite?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "What language do people use to pray?",
+      "romanian": "În ce limbă se rostește rugăciunea?",
+      "transliteration": "In ce LIMBa se rosteste rugaciunea?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Do they perform it outdoors or indoors?",
+      "romanian": "Se face mai mult afară sau înăuntru?",
+      "transliteration": "Se face mai mult afara sau INauntru?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Is there a special toast for guests?",
+      "romanian": "Se face un toast special pentru oaspeți?",
+      "transliteration": "Se face un toast SPECIAL pentru oaspeți?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "How do families prepare the night before?",
+      "romanian": "Cum se pregătește familia cu o seară înainte?",
+      "transliteration": "Cum se pregateste FAMILIA cu o seara inainte?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "What do children do during the celebration?",
+      "romanian": "Ce rol au copiii în timpul sărbătorii?",
+      "transliteration": "Ce ROL au copiii in timpul sarbatorii?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Hope feels like sunlight through blinds.",
+      "romanian": "Speranța e ca lumina soarelui prin jaluzele.",
+      "transliteration": "speranța e ca LUMINA SOARELUI prin JALUZELE",
+      "category": "Hope",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "I hold on, then let go.",
+      "romanian": "Țin strâns, apoi las ușor.",
+      "transliteration": "ȚIN STRANS, apoi LAS UȘOR",
+      "category": "Hope",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Today, I choose curiosity over dread.",
+      "romanian": "Azi aleg curiozitatea în locul groazei.",
+      "transliteration": "aZI aLEG curioZItatea IN locul gROAzei",
+      "category": "Hope",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "I text first, not when I'm ready.",
+      "romanian": "Trimit mai întâi mesajul, nu când sunt gata.",
+      "transliteration": "TRIMIT mai ÎNTAI mesAJul, nu când sunt GAta",
+      "category": "Hope",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "I clean one corner for tomorrow.",
+      "romanian": "Curăț un colț pentru mâine.",
+      "transliteration": "CUrăț un COLȚ pentru mâiNE",
+      "category": "Hope",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Hope is asking, not assuming.",
+      "romanian": "Speranța e să întrebi, nu să presupui.",
+      "transliteration": "speranța e SĂ înTREBI, nu SĂ preSUPUI",
+      "category": "Hope",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "I save the best reply for later.",
+      "romanian": "Păstrez răspunsul bun pentru mai târziu.",
+      "transliteration": "pĂSTREZ RĂspunsul bun pentru mai TÂRZIU",
+      "category": "Hope",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Which exit should I take?",
+      "romanian": "Pe ce ieșire să ies?",
+      "transliteration": "Pe ce IEȘIRE să IES?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Is this stop for Central?",
+      "romanian": "Stația asta merge spre Central?",
+      "transliteration": "STATIA asta MERGE spre CENTRAL?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "How can I avoid traffic here?",
+      "romanian": "Cum pot ocoli traficul aici?",
+      "transliteration": "Cum pot OCOLI TRAFICUL aICI?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Is there a shortcut through here?",
+      "romanian": "Există o scurtătură pe aici?",
+      "transliteration": "Exista o SCURTĂTURĂ pe aICI?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Can you mark it on a map?",
+      "romanian": "Poți să-mi arăți pe o hartă?",
+      "transliteration": "POȚI să-mi ARĂȚI pe o HARTĂ?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Which direction is the river?",
+      "romanian": "În ce direcție e râul?",
+      "transliteration": "În ce DIRECȚIE e RÂUL?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Where can I park nearby?",
+      "romanian": "Unde pot parca aproape?",
+      "transliteration": "UNDE pot PARCA aPROAPE?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "What’s the price for two?",
+      "romanian": "Cât costă două bucăți, vă rog?",
+      "transliteration": "Cat costa doua bucați, va rog?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Can I see the sizes you have?",
+      "romanian": "Ce mărimi aveți aici, vă rog?",
+      "transliteration": "Ce marimi aveti aici, va rog?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "How much is the total with delivery?",
+      "romanian": "Care e totalul cu livrarea?",
+      "transliteration": "Care e totalul cu livrarea?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Do you accept returns without a bill?",
+      "romanian": "Primiți retur fără bon?",
+      "transliteration": "Primiți retur fara bon?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Is it cheaper if I buy today?",
+      "romanian": "E vreo reducere dacă cumpăr acum?",
+      "transliteration": "E vreo reducere daca cumpar acum?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Do you have it in my size today?",
+      "romanian": "Aveți mărimea mea azi?",
+      "transliteration": "Aveti marimea mea azi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "What’s the price per kilogram?",
+      "romanian": "Care e prețul pe kilogram?",
+      "transliteration": "Care e pretul pe kilogram?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Take a slow walk, really notice.",
+      "romanian": "Fă o plimbare lentă, chiar observă.",
+      "transliteration": "Fa o plimbare LENTA, chiar obSERva.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Text someone, tell them thanks.",
+      "romanian": "Trimite un mesaj, spune-le mulțumesc.",
+      "transliteration": "Trimite un ME-SAJ, spune-le mulTUMESC.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Clean one corner, feel the calm.",
+      "romanian": "Curăță un colț, simte calmul.",
+      "transliteration": "Cu-rață un COLT, simte CALMUL.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Open a window, let fresh air in.",
+      "romanian": "Deschide o fereastră, lasă aerul proaspăt.",
+      "transliteration": "DeSCHI-de o fe-REas-tra, laSA aeRUL pros-PAT.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Drink water, then sit for ten.",
+      "romanian": "Bea apă, apoi stai zece minute.",
+      "transliteration": "BEA a-PA, a-poI stai ZE-ce miNUTE.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Compliment yourself, out loud, today.",
+      "romanian": "Fă-ți un compliment, cu voce tare, azi.",
+      "transliteration": "Fa-ti un comPLIMent, cu VO-ce ta-re, a-ZI.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Eat standing up sometimes, just breathe.",
+      "romanian": "Mănâncă în picioare uneori, doar respiră.",
+      "transliteration": "MaNAN-ca in PI-cioa-re u-ne-oR, doAR resPI-ra.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Where is the arrivals exit, please?",
+      "romanian": "Unde este ieșirea pentru sosiri, vă rog?",
+      "transliteration": "UNde este IEȘirea pentru SOsiRi, va ROG?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "I missed my baggage, where now?",
+      "romanian": "Am ratat bagajul, ce fac acum?",
+      "transliteration": "AM raTAT baGAJul, ce FAC aCum?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "I need to file a luggage claim.",
+      "romanian": "Trebuie să depun o reclamație pentru bagaje.",
+      "transliteration": "TREbuie sa dePU N o reCLAmație penTRU baGAJE",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "My bag is damaged, help please.",
+      "romanian": "Bagajul meu e deteriorat, mă puteți ajuta, vă rog?",
+      "transliteration": "BAgaJul MEU e deteriORat, ma puTeți aJUta, va ROG?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Do you have a public Wi Fi?",
+      "romanian": "Aveți Wi Fi public aici?",
+      "transliteration": "AVEți wi fi puBliC aici?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "How long does passport take here?",
+      "romanian": "Cam cât durează controlul pașapoartelor aici?",
+      "transliteration": "CAM cat DUreaza conTROLul paȘaPOARtelor aICI?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Where can I buy duty free?",
+      "romanian": "Unde pot cumpăra duty free?",
+      "transliteration": "UNde pot cumPAra DUTHY FREE?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Tell me what you feel tonight",
+      "romanian": "Spune-mi ce simți azi noapte, te rog.",
+      "transliteration": "Spune-mi ce SIMti AZi noapte, te ROG.",
+      "category": "Love",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "I want to be your comfort",
+      "romanian": "Vreau să fiu liniștea ta.",
+      "transliteration": "VREau să fiu liNIștea ta.",
+      "category": "Love",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Your arms feel like home to me",
+      "romanian": "Brațele tale mă fac să simt acasă.",
+      "transliteration": "BRațele taLE mă FAC să SIMt aCĂSĂ.",
+      "category": "Love",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Let’s make tonight gentle and slow",
+      "romanian": "Haide să fie seara asta blândă, fără grabă.",
+      "transliteration": "HAide să fie seARa asTA BLÂndă, FĂRĂ GRABĂ.",
+      "category": "Love",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "I trust you with my real heart",
+      "romanian": "Te las să-mi știi inima, fără să o ascund.",
+      "transliteration": "Te LAS să-mi ȘTII INima, FĂRĂ să o asCUND.",
+      "category": "Love",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Your words stay with me all day",
+      "romanian": "Vorbele tale rămân cu mine toată ziua.",
+      "transliteration": "VORbele taLE RĂMÂN cu MIne TOATĂ ZIUA.",
+      "category": "Love",
+      "generated_at": "2026-12-19T19:03:31.105538"
+    },
+    {
+      "english": "Kiss me, then breathe with me",
+      "romanian": "Sărută-mă, apoi respiră cu mine.",
+      "transliteration": "SĂRUTĂ-mă, Apoi resPIră cu MIne.",
+      "category": "Love",
+      "generated_at": "2026-12-19T19:03:31.105538"
     }
   ],
-  "last_updated": "2026-12-18T22:52:07.850519"
+  "last_updated": "2026-12-19T19:03:31.105538"
 }

@@ -1223,7 +1223,39 @@
     {
       "category": "Emergency & Health",
       "date": "2026-12-18"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-19"
     }
   ],
-  "last_updated": "2026-12-18T22:52:07.878492"
+  "last_updated": "2026-12-19T19:03:31.130227"
 }
