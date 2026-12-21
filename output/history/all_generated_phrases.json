@@ -33241,7 +33241,399 @@
       "transliteration": "CÂNd te BLOchezi, SCHIMbă înTREbaRea.",
       "category": "Wisdom",
       "generated_at": "2026-12-20T19:11:16.089923"
+    },
+    {
+      "english": "Your kindness warmed my whole day.",
+      "romanian": "Bunătatea ta mi-a încălzit toată ziua.",
+      "transliteration": "bunATAtEa ta mi-a INcAlZit TOatA ziua",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I feel proud of myself today.",
+      "romanian": "Astăzi simt mândrie pentru mine.",
+      "transliteration": "asTÁzi simt mAnDRIE penTRU miNe",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "That compliment made me stand taller.",
+      "romanian": "Lauda aceea m-a făcut să stau mai drept.",
+      "transliteration": "laUda aCEea m-a FĂcut sĂ stau mai drEpt",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I laughed so hard, I needed it.",
+      "romanian": "Am râs atât de tare, încât mi-a fost necesar.",
+      "transliteration": "am rÁS ATÁt de taRe, InCât mi-a fost neceSAR",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "The sun came out and I breathed easy.",
+      "romanian": "A ieșit soarele și am respirat ușor.",
+      "transliteration": "a ieȘIt soARele șI am resPIrat UȘor",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "My playlist hit perfectly, right on time.",
+      "romanian": "Piesa de pe playlist a nimerit perfect, fix la timp.",
+      "transliteration": "pieSA de pe PLei-list a niMERIt perFECt, fix la timp",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I fixed it, and my mind is clear.",
+      "romanian": "Am reparat, și mintea mea e limpede.",
+      "transliteration": "am rePArat, șI MINtea meA e LIMpeDe",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I need a doctor to examine me",
+      "romanian": "Am nevoie de un consult medical.",
+      "transliteration": "Am NEVOIE de un CONSULT medICAL.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Can you help me with my prescription?",
+      "romanian": "Mă puteți ajuta cu prescripția?",
+      "transliteration": "MA puTEți ajuTA cu presCRIPția?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I lost my prescription, what now?",
+      "romanian": "Am pierdut rețeta, ce fac acum?",
+      "transliteration": "Am pieRDUT reTEta, ce FAC aCUM?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Can I get it today?",
+      "romanian": "Pot să o primesc azi?",
+      "transliteration": "Pot sa o priMESc azi?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I need to know the price, please.",
+      "romanian": "Vă rog, cât costă acest medicament?",
+      "transliteration": "Vă ROG, CÂT COSta aCES t mediCAMent?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Do you sell over the counter here?",
+      "romanian": "Vând și fără rețetă, la dumneavoastră?",
+      "transliteration": "Vând și FĂRĂ reTEtă, la dumNEavoastră?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "How do I take it correctly?",
+      "romanian": "Cum îl iau corect, vă rog?",
+      "transliteration": "Cum îl IAU coRECT, vă ROG?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I need a fresh badge today",
+      "romanian": "Am nevoie de o insignă nouă azi.",
+      "transliteration": "Am NEVOIE de o INSIgnă NOUĂ azi.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Can you set up my email access",
+      "romanian": "Poți să îmi activezi accesul la email?",
+      "transliteration": "Poți să îmi ACtivezi ACcesul la EMAIL?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Where is the office printer toner?",
+      "romanian": "Unde găsesc tonerul pentru imprimantă?",
+      "transliteration": "UNde GĂSesc TONerul pentru IMprimantă?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Can someone reset my workstation login",
+      "romanian": "Poți să resetezi autentificarea la stația mea de lucru?",
+      "transliteration": "Poți să REsetEzi AUtENTificarea la STAția mea de LUCRU?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I’m running late, what’s next?",
+      "romanian": "Întârzii, ce urmează după asta?",
+      "transliteration": "ÎNTârzii, ce URmează DUPĂ asta?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Who approves purchase orders here?",
+      "romanian": "Cine aprobă comenzile de achiziție aici?",
+      "transliteration": "CIne aPROBĂ coMENzile de aCHIZIție AICI?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Can you share the latest cost sheet",
+      "romanian": "Poți să îmi trimiți situația de costuri actualizată?",
+      "transliteration": "Poți să îmi TRImiti SItuatia de COSTURI acTUalizată?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "The venue is so beautiful tonight",
+      "romanian": "Locul e atât de frumos azi, chiar merită",
+      "transliteration": "Lokul e aTÂt de fruMOS azi, chiar meRITĂ",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Should we arrive a bit early?",
+      "romanian": "Ar fi mai bine să ajungem puțin mai devreme?",
+      "transliteration": "Ar fi MAI biNE să AJUNGem PUțin mai deVREme?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I brought a small gift for you",
+      "romanian": "Am adus un mic cadou pentru tine",
+      "transliteration": "Am adus un mic caDOU penTRU tiNe",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Do you need help setting up?",
+      "romanian": "Ai nevoie de ajutor ca să punem totul la punct?",
+      "transliteration": "Ai NEvoie de aJUtor ca să puNEM totul la PUNCT?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "What time does the party end?",
+      "romanian": "La ce oră se termină petrecerea?",
+      "transliteration": "La ce OAră se TERmină peTreceRea?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Let’s take coats to the hallway",
+      "romanian": "Hai să ducem paltoanele pe hol",
+      "transliteration": "Hai să DUcem palTOAnele pe hol",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Do you want music louder or softer?",
+      "romanian": "Vrei muzica mai tare sau mai încet?",
+      "transliteration": "Vrei MUZica mai TARe sau mai ÎNcet?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I take a calm morning shower.",
+      "romanian": "Fac dus dimineața, liniștit.",
+      "transliteration": "Fac dus dimineata, lINistit.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I brush my teeth, then rinse.",
+      "romanian": "Mă spăl pe dinți, apoi clătesc.",
+      "transliteration": "Ma spAL pe dinti, apoi clAtesc.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I put on deodorant right away.",
+      "romanian": "Pun deodorantul imediat.",
+      "transliteration": "Pun deodoRANTul iMEDiat.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I brew coffee and open the day.",
+      "romanian": "Fac cafea, și pornesc ziua.",
+      "transliteration": "Fac caFEA, si pornesc ZIua.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I take my meds with breakfast.",
+      "romanian": "Îmi iau medicamentele la micul dejun.",
+      "transliteration": "Imi iau mediCAMenTLE la miCUL dejun.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I lock the door and double-check.",
+      "romanian": "Încui ușa și verific încă o dată.",
+      "transliteration": "InCUI usa si veriFIC inca o daTa.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I drink water slowly, no rush.",
+      "romanian": "Beau apă încet, fără grabă.",
+      "transliteration": "BEau apA InCET, FAră graBĂ.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I do what matters, right now.",
+      "romanian": "Fac ce contează, chiar acum.",
+      "transliteration": "Fac ce CONTEAZĂ, chiar aCUM.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Today I choose courage over comfort.",
+      "romanian": "Azi aleg curajul, nu confortul.",
+      "transliteration": "Azi aLEG cuRAjul, nu conFORTul.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I start, then I learn my way.",
+      "romanian": "Încep, apoi învăț drumul.",
+      "transliteration": "InCEP, aPoi înVĂȚ druMUL.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "My purpose sounds like simple honesty.",
+      "romanian": "Scopul meu sună a onestitate simplă.",
+      "transliteration": "ScOPul meu SU-NĂ a oNEStitate simPlĂ.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I make one hard thing smaller.",
+      "romanian": "Fac un lucru greu mai ușor.",
+      "transliteration": "Fac uN LUCRU greu mai uȘOR.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I ask for help without shame.",
+      "romanian": "Cerer ajutor fără rușine.",
+      "transliteration": "CeR ajUtor FĂRĂ ruȘIne.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I show up, even when it's messy.",
+      "romanian": "Mă văd la treabă, chiar și când e încurcat.",
+      "transliteration": "Mă VĂD la treA-BĂ, CHIar și CÂND e încurCAT.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Is there a storm coming soon?",
+      "romanian": "Se prevede o furtună mai târziu?",
+      "transliteration": "Se PREVEDE o FURTUNA mai TARZIU?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "How's the wind chill today?",
+      "romanian": "Cum e cu frigul dat de vânt azi?",
+      "transliteration": "Cum e cu FRIGUL DAT de VAnt azi?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Do you hear birds outside right now?",
+      "romanian": "Auzi păsări afară chiar acum?",
+      "transliteration": "AUZI paSARi aFAra CHIAR aCUM?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "It smells like pine here.",
+      "romanian": "Aici miroase a pin.",
+      "transliteration": "aICI MIROASE a PIN.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "The streets feel slippery from dew.",
+      "romanian": "Străzile par alunecoase de la rouă.",
+      "transliteration": "STRAzile PAR alUNeCOASE de la ROua.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Should I wear a warmer jacket?",
+      "romanian": "Să port o jachetă mai groasă?",
+      "transliteration": "Sa PORT o JAcheta mai GROASA?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Is it cold in the shade?",
+      "romanian": "E rece la umbră?",
+      "transliteration": "E RECE la UMbra?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I feel safe, but I’m still alert.",
+      "romanian": "Mă simt în siguranță, dar sunt încă atent.",
+      "transliteration": "Ma simt in SIGURANta, dar sunt INca atENt.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I can feel my anger turning inward.",
+      "romanian": "Simt cum furia se întoarce spre mine.",
+      "transliteration": "Simt cum FUria se INtoaRce spre MIne.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Jealousy pops up, then I breathe through.",
+      "romanian": "Se aprinde gelozia, apoi respir și trec mai departe.",
+      "transliteration": "Se aPRINde geLOzia, Apoi resPIR și tREC mai dePARte.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I feel calm when I unclench my jaw.",
+      "romanian": "Mă liniștesc când îmi încleștez fălcile mai puțin.",
+      "transliteration": "Ma liNIștesc CANd imi INcleșteZ fălcile mai PUțin.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "Fear is here, but I move anyway.",
+      "romanian": "Frica e aici, dar merg mai departe oricum.",
+      "transliteration": "FRiCa e aICI, dar MERG mai dePARte oRICum.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I feel tenderness toward myself right now.",
+      "romanian": "Simt blândețe față de mine chiar acum.",
+      "transliteration": "Simt BLANdețe FAță de MIne chiar aCUM.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T22:28:35.763675"
+    },
+    {
+      "english": "I feel inspired, so I’ll start small.",
+      "romanian": "Simt inspirație, așa că încep cu ceva mic.",
+      "transliteration": "Simt inSPiRAție, așa ca INcep cu ceva MIC.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-21T22:28:35.763675"
     }
   ],
-  "last_updated": "2026-12-20T19:11:16.089923"
+  "last_updated": "2026-12-21T22:28:35.763675"
 }
