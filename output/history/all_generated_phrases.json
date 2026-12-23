@@ -34025,7 +34025,399 @@
       "transliteration": "ImI proTEJez diMIneTile penTRu aVANT.",
       "category": "Growth",
       "generated_at": "2026-12-22T20:46:03.446520"
+    },
+    {
+      "english": "You make me feel seen, always.",
+      "romanian": "Mă faci să mă simt văzut, mereu.",
+      "transliteration": "Ma faci sa ma simt VAZUT, mereu.",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Thanks for your patience with me.",
+      "romanian": "Mulțumesc pentru răbdarea ta cu mine.",
+      "transliteration": "Multumesc pentru RABDArea ta cu MINE.",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I trust your silence too.",
+      "romanian": "Am încredere și în tăcerea ta.",
+      "transliteration": "Am incredere si in TACEREA ta.",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "We cool off together, no drama.",
+      "romanian": "Ne calminăm împreună, fără dramă.",
+      "transliteration": "Ne CALMINam impreuna, fara DRAMA.",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Let’s be honest, even gently.",
+      "romanian": "Să fim sinceri, chiar și blând.",
+      "transliteration": "Sa fim SINceri, chiar si BLAND.",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "You remember the little details.",
+      "romanian": "Tu ții minte și detaliile mici.",
+      "transliteration": "Tu tii MINte si DETALIile MICI.",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I feel lighter after we talk.",
+      "romanian": "Mă simt mai ușor după ce vorbim.",
+      "transliteration": "Ma simt mai USOR dupa ce VORBim.",
+      "category": "Friendship",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Do one hard conversation, not later.",
+      "romanian": "Poartă o conversație grea, nu mai târziu.",
+      "transliteration": "Poarta o conversatie GREa, nu mai TARZIU.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Say no once, without over-explaining.",
+      "romanian": "Spune nu o dată, fără să explici prea mult.",
+      "transliteration": "Spune NU o DATA, fara sa EXPLICI prea MULT.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Ask, then listen with full focus.",
+      "romanian": "Întreabă, apoi ascultă cu toată atenția.",
+      "transliteration": "Intreaba, apoi ASCULTA cu TOATA ATENTIA.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Delete one distracting app today.",
+      "romanian": "Șterge o aplicație care te distrage azi.",
+      "transliteration": "Sterge o aplicatie care te DISTRAge AZI.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Write down your excuses, then drop them.",
+      "romanian": "Notează-ți scuzele, apoi lasă-le jos.",
+      "transliteration": "Noteaza-ti SCUZEle, apoi lasale JOS.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Choose one message to send today.",
+      "romanian": "Alege un mesaj pe care să-l trimiți azi.",
+      "transliteration": "Alege un MESAJ pe care sa-l TRIMITI azi.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Set a tiny reward after the work.",
+      "romanian": "Pune o mică recompensă după muncă.",
+      "transliteration": "Pune o MICA REcompensa dupa MUNCA.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I agree, but with one condition.",
+      "romanian": "Sunt de acord, dar cu o singură condiție.",
+      "transliteration": "Sunt de ACORD, dar cu o sinGURĂ conDIȚIE.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I think you're missing one thing.",
+      "romanian": "Cred că lipsește un detaliu din asta.",
+      "transliteration": "CreD că LI PSEȘte un deTAliu din aCea.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I hear you, yet I hesitate.",
+      "romanian": "Te înțeleg, dar ezit să fiu de acord.",
+      "transliteration": "Te înȚELEG, dar E ZIT să fiu de aCORD.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Fair enough, let’s keep it simple.",
+      "romanian": "E corect, hai să o ținem simplu.",
+      "transliteration": "E coRECT, hai să o ținem SIMPLU.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I’m not saying no, just not yet.",
+      "romanian": "Nu spun nu, doar încă nu.",
+      "transliteration": "Nu SPUN nu, doar ÎNCA nu.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Exactly, that’s the main point.",
+      "romanian": "Exact, acesta e punctul principal.",
+      "transliteration": "ExACT, aCESta e puncTUL prinCIpal.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I’d choose a different approach.",
+      "romanian": "Eu aș alege o abordare diferită.",
+      "transliteration": "Eu aș aL EGE o aBOdarE diFErită.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Keep going, even if it's messy.",
+      "romanian": "Continua, chiar daca iti iese haotic.",
+      "transliteration": "kon-tin-u-a, chiar da-ca iti IE-se ha-o-tik",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Confident beats perfect, every time.",
+      "romanian": "Increderea bate perfectiunea, de fiecare data.",
+      "transliteration": "in-cre-de-rea BA-te per-fec-ti-u-nea, de fie-ca-re DA-ta",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Write it down, then start.",
+      "romanian": "Noteaza-l, apoi incepe.",
+      "transliteration": "no-te-a-za-l, a-poi in-ce-pe",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Make it measurable, not just hopeful.",
+      "romanian": "Fais-o masurabila, nu doar speranta.",
+      "transliteration": "fai-și-o ma-su-ra-bi-la, nu doar spe-ran-ta",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Celebrate your discipline, not only results.",
+      "romanian": "Sarbatoreste disciplina, nu doar rezultatele.",
+      "transliteration": "sar-ba-to-reș-te dis-ci-pli-na, nu doar re-zul-ta-te-le",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Say what you want, clearly.",
+      "romanian": "Spune ce vrei, clar.",
+      "transliteration": "spu-ne CHE vrei, kLAR",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "One call, one email, then breathe.",
+      "romanian": "Un apel, un email, apoi respira.",
+      "transliteration": "un a-pel, un e-mail, a-poi res-pi-ra",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I adjust my pace, gently.",
+      "romanian": "Îmi ajusteZ ritmul, blând.",
+      "transliteration": "Imi AJUSTEZ ritmul, blând.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I say no without guilt.",
+      "romanian": "Spun nu fără vină.",
+      "transliteration": "SPUN nu fărĂ vină.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I take breaks before I burn out.",
+      "romanian": "Fac pauze înainte să mă epuizez.",
+      "transliteration": "FAC pauze INAINTE sa ma epuizez.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I soften the tension in my jaw.",
+      "romanian": "Îmi înmoaie maxilarul tensiunea.",
+      "transliteration": "Imi ÎNMOAIE maxilarul tensiunea.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I return to center between meetings.",
+      "romanian": "Mă întorc la centru între întâlniri.",
+      "transliteration": "MA întorc la CENTru intre întâlniri.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "One small thing, then another.",
+      "romanian": "Un lucru mic, apoi încă unul.",
+      "transliteration": "Un LUCRU mic, apoi ÎNCĂ unul.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I keep my energy for what matters.",
+      "romanian": "Îmi păstrez energia pentru ce contează.",
+      "transliteration": "Imi PAstrez ENERGIA pentru ce CONtează.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I fix gadgets on rainy afternoons.",
+      "romanian": "Îmi repar gadgeturile în după-amiezi ploioase.",
+      "transliteration": "imi REpar gadGETuRile in duPA-aMEaze ploioase",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I go for a sunset walk alone.",
+      "romanian": "Mă plimb singur la apus.",
+      "transliteration": "ma plimb SINgur la Aps",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I try salsa classes, step by step.",
+      "romanian": "Încerc cursuri de salsa, pas cu pas.",
+      "transliteration": "inCERc CURsuri de SAlsa, pas cu pas",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I cook one new dish each week.",
+      "romanian": "Gătesc câte un fel nou în fiecare săptămână.",
+      "transliteration": "gaTesc CATE un fel nou in fieCAre saPTAmanA",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I climb stairs with a podcast on.",
+      "romanian": "Urc scările cu un podcast în căști.",
+      "transliteration": "URc scaRile cu un PODcast in casTI",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I make simple smoothies after work.",
+      "romanian": "Fac smoothie-uri simple după muncă.",
+      "transliteration": "FAC SMOOthiurI SIMple duPA munCA",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I organize charity books for donation.",
+      "romanian": "Sortez cărți pentru donație, la bibliotecă.",
+      "transliteration": "SORtez caRti penTRU doNAȚie, la bIBlioteCA",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Could I see the vegetarian options?",
+      "romanian": "Pot vedea opțiunile vegetariene, te rog?",
+      "transliteration": "Pot VEDA opțiunile VEGETARIENE, te ROG?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Any specials besides the chef’s plate?",
+      "romanian": "Aveți ceva special și în afară de farfuria bucătarului?",
+      "transliteration": "AVEți ceva SPEcial si IN afara de FARFURIA buCATARULUI?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Do you have vegan choices today?",
+      "romanian": "Aveți opțiuni vegane astăzi?",
+      "transliteration": "A-veți oPȚIUni VE-gane AS-tăzi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Can I get it less salty?",
+      "romanian": "Îmi puteți face mâncarea mai puțin sărată?",
+      "transliteration": "Îmi puTEți faCE maNCArea MAI puțin SĂrată?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I want the fries extra crispy.",
+      "romanian": "Vreau cartofi prăjiți foarte crocanți, te rog.",
+      "transliteration": "VREau carTOFI prăJIți FOARte CROcanți, te ROG.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Is there a sauce with no sugar?",
+      "romanian": "Aveți un sos fără zahăr?",
+      "transliteration": "A-veți un SOS FĂRĂ zaHĂR?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Can we get no onions, please?",
+      "romanian": "Ne puteți face farfuria fără ceapă, vă rog?",
+      "transliteration": "Ne puTEți faCE FARfuria FĂRĂ CEaPĂ, vă rog.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I practice kindness with myself today.",
+      "romanian": "Exersez bunătatea și cu mine azi.",
+      "transliteration": "Exersez bunătatea și cu MINE azi.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I forgive quickly, and move on.",
+      "romanian": "Îmi iert repede, și merg mai departe.",
+      "transliteration": "Îmi IERT repede, și merg mai departe.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I unclog my mind, one thought at a time.",
+      "romanian": "Îmi deblochez mintea, un gând pe rând.",
+      "transliteration": "Îmi deBL0chez MINtea, un GÂND pe RÂND.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I turn down the volume on stress.",
+      "romanian": "Dau încet volumul stresului.",
+      "transliteration": "Dau înCET volumul STRESului.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "My dreams can start small.",
+      "romanian": "Visul meu poate începe mic.",
+      "transliteration": "VI-sul meu poate înCEPE mic.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I speak less, listen more today.",
+      "romanian": "Azi vorbesc mai puțin și ascult mai mult.",
+      "transliteration": "Azi vorbesc mai PUȚIN și asKULT mai MULT.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "I choose gratitude for what is here.",
+      "romanian": "Aleg recunoștința pentru ce e aici.",
+      "transliteration": "Aleg reCUNOșTINȚA pentru ce e AICI.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T20:31:51.064657"
     }
   ],
-  "last_updated": "2026-12-22T20:46:03.446520"
+  "last_updated": "2026-12-23T20:31:51.064657"
 }
