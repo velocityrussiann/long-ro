@@ -34417,7 +34417,399 @@
       "transliteration": "Aleg reCUNOșTINȚA pentru ce e AICI.",
       "category": "Positive Life",
       "generated_at": "2026-12-23T20:31:51.064657"
+    },
+    {
+      "english": "Is there an extra charge for parking?",
+      "romanian": "Se plătește extra pentru parcare?",
+      "transliteration": "Se pLĂtește ex-tra pen-tru par-ca-re?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Do you have accessible rooms for me?",
+      "romanian": "Aveți camere accesibile pentru persoane cu dizabilități?",
+      "transliteration": "A-veți ca-me-re a-CES-și-bi-le pen-tru per-soa-ne cu di-za-bi-litĂți?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "What time is check-in today?",
+      "romanian": "La ce oră e posibil check-in azi?",
+      "transliteration": "La ce o-rĂ e po-si-bil cheK-IN a-zi?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Can I store valuables at reception?",
+      "romanian": "Puteți să-mi păstrați obiectele de valoare la recepție?",
+      "transliteration": "Pu-teți sĂ-mi păs-trați ob-IEC-te-le de va-loa-re la re-cep-ție?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Do you have a desk for business work?",
+      "romanian": "Există o masă potrivită pentru laptop în cameră?",
+      "transliteration": "E-xis-tĂ o ma-sĂ po-tri-vi-tă pen-tru laP-TOP în ca-me-ră?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Is breakfast included in the room rate?",
+      "romanian": "Micul dejun este inclus în prețul camerei?",
+      "transliteration": "Mi-cul de-JUN es-te in-clu-s în pre-țul ca-me-rei?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Is there a smoking area on site?",
+      "romanian": "Există o zonă pentru fumat în hotel?",
+      "transliteration": "E-xis-tĂ o zo-NĂ pen-tru fu-mat în ho-tel?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I hear you, give me time.",
+      "romanian": "Te aud, dă-mi puțin timp.",
+      "transliteration": "Te AUD, da-mi PUȚIN timp.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Take a breath, we will manage.",
+      "romanian": "Respiră, o să ne descurcăm.",
+      "transliteration": "ResPIRĂ, o să ne DEScurcăm.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Let’s wait for the right moment.",
+      "romanian": "Așteptăm momentul potrivit.",
+      "transliteration": "AȘTEptăm MOmentul poTRIVIT.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "No rush, I’m handling it carefully.",
+      "romanian": "Fără grabă, mă ocup cu grijă.",
+      "transliteration": "FĂRĂ graBĂ, mă oCUP cu griJĂ.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Please wait, I need to verify.",
+      "romanian": "Te rog, așteaptă, trebuie să verific.",
+      "transliteration": "Te ROG, aȘTEaptă, TREbuie să veRIFIC.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Stay with me, it takes a sec longer.",
+      "romanian": "Stai cu mine, mai durează puțin.",
+      "transliteration": "STAi cu MIne, mai duREaZĂ puȚIN.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I’m stuck, but I won’t panic.",
+      "romanian": "Sunt blocat, dar nu intru în panică.",
+      "transliteration": "SUNT bloCAT, dar nu inTRU în PAniCĂ.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Let’s lock in a time window.",
+      "romanian": "Hai să fixăm un interval orar.",
+      "transliteration": "HAI sa FIXAM un INTERval ORAR.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I’ll draft a plan for tomorrow.",
+      "romanian": "Îți fac un plan pentru mâine, pe scurt.",
+      "transliteration": "Iti FAC un PLAN pentru MÂINE, pe SCURT.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "What’s the deadline for decisions?",
+      "romanian": "Care e termenul limită pentru decizii?",
+      "transliteration": "CARe e TERmenul LImită pentru deCIzii?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "We can map it in 10 minutes.",
+      "romanian": "Putem schița traseul în zece minute.",
+      "transliteration": "puTEM schiTA TRaseul in ZEce MIne te.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I want to include a buffer.",
+      "romanian": "Vreau să includem o marjă de siguranță.",
+      "transliteration": "vRĂU sa INcludem o MARjă de SIguRANță.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Let’s plan a backup if it rains.",
+      "romanian": "Dacă plouă, avem un plan de rezervă.",
+      "transliteration": "DAcă PLOUĂ, aVEM un PLAN de reZERVĂ.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Can we choose a quiet meeting spot?",
+      "romanian": "Putem alege un loc mai liniștit pentru întâlnire?",
+      "transliteration": "puTEM aLge un LOC mai LIniștit pentru ÎntâLnire?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Let me introduce myself, quickly",
+      "romanian": "Doresc să mă prezint, pe scurt.",
+      "transliteration": "Doresc sa ma PREZINT, pe SCURT.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Please call me Alex, by the way",
+      "romanian": "Spune-mi Alex, te rog, ca sa fie mai simplu.",
+      "transliteration": "SPUNE-MI Alex, TE ROG, ca sa fie mai simplu.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "What brings you to this event?",
+      "romanian": "Ce te aduce la evenimentul acesta?",
+      "transliteration": "Ce TE ADUCE la EVEnimentul acesta?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I heard great things about you",
+      "romanian": "Am auzit lucruri foarte bune despre tine.",
+      "transliteration": "Am AUZIT luCRURI foarte BUNE despre TINE.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Thanks for helping me earlier",
+      "romanian": "Mulțumesc că m-ai ajutat mai devreme.",
+      "transliteration": "MulTUMESC ca m-ai AJUTAT mai DEVREME.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Could we talk about your role?",
+      "romanian": "Putem vorbi puțin despre rolul tău?",
+      "transliteration": "Pu tem VORBI putin desPRE rolul TAU?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Do you prefer coffee or tea?",
+      "romanian": "Tu bei mai mult cafea sau ceai?",
+      "transliteration": "Tu BEI mai MULT cafea SAU ceAI?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I can’t breathe, my chest hurts",
+      "romanian": "Nu pot să respir, mă doare pieptul.",
+      "transliteration": "Nu pot sa RESPIR, ma DOARE pieptul.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "My asthma is flaring up now",
+      "romanian": "Criza mea de astm s-a agravat acum.",
+      "transliteration": "CRIZA mea de ASTM s-a AGRAVAT acum.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "My lips are swelling, please",
+      "romanian": "Sunt cu buzele umflate, vă rog.",
+      "transliteration": "Sunt cu buzele UMFLATE, va ROG.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I think I have food poisoning",
+      "romanian": "Cred că am toxiinfecție alimentară.",
+      "transliteration": "Cred ca am toxiINFECTIE alimentara.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Vomiting and severe diarrhea started",
+      "romanian": "Am început vărsături și diaree severă.",
+      "transliteration": "Am INCEPUT varsaturi si DIAREE severa.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I have a bad allergic reaction",
+      "romanian": "Am o reacție alergică puternică.",
+      "transliteration": "Am o REACTIE alergica PUTERNICA.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I’m choking, I can’t talk",
+      "romanian": "Mă înec, nu pot să vorbesc.",
+      "transliteration": "Ma INEC, nu pot sa VORBESC.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "How long is the ride to downtown?",
+      "romanian": "Cât durează până în centru?",
+      "transliteration": "Cat durează PANĂ în CENTRU?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Is this bus going the right way?",
+      "romanian": "Merge pe aici în direcția corectă?",
+      "transliteration": "Merge pe AICI in DIRECȚIA corectă?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Do I need to show my ticket?",
+      "romanian": "Trebuie să arăt legitimația la control?",
+      "transliteration": "Trebuie sa ARĂT legitimația la CONTROL?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Where can I change buses?",
+      "romanian": "Unde fac transferul, vă rog?",
+      "transliteration": "Unde FAC transferul, va ROG?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Does this line stop at the hospital?",
+      "romanian": "Oprește la spital, da?",
+      "transliteration": "Oprește la SPITAL, da?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Is there a place to sit for seniors?",
+      "romanian": "E loc de șezut pentru persoane în vârstă?",
+      "transliteration": "E loc de ȘEZUT pentru PERSOANE in VARSTĂ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Is there Wi-Fi on this metro?",
+      "romanian": "Are metroul Wi-Fi?",
+      "transliteration": "ARE metroul WI-FI?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Thank you for the steady presence.",
+      "romanian": "Mulțumesc pentru prezența ta constantă.",
+      "transliteration": "MULȚUMESC pentru PREZEnta ta CONS-tanta.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I’m grateful for your honest perspective.",
+      "romanian": "Îți sunt recunoscător pentru perspectiva ta sinceră.",
+      "transliteration": "ÎȚI sunt RECUNOȘCĂTOR pentru perspecTIVA ta SIN-eRĂ.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Thanks for listening without rushing me.",
+      "romanian": "Mulțumesc că ai ascultat fără să mă grăbești.",
+      "transliteration": "MULȚUMESC că ai AScul-tat FĂRĂ să mă GRĂbești.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Thank you for checking the small details.",
+      "romanian": "Îți mulțumesc că ai verificat și detaliile mici.",
+      "transliteration": "ÎȚI MULȚUMESC că ai veriFICat și deTALIILE miCI.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I appreciate your gentle honesty today.",
+      "romanian": "Apreciez sinceritatea ta blândă, azi.",
+      "transliteration": "AprecieZ sinCERIatea ta BLÂNDĂ, aZI.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Thanks for making things feel possible.",
+      "romanian": "Mulțumesc că ai făcut totul să pară posibil.",
+      "transliteration": "MULȚUMESC că ai fă-cut TOtul să PAltă poSI-bil.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I’m thankful for your calm follow-through.",
+      "romanian": "Îți mulțumesc pentru consecvența ta calmă.",
+      "transliteration": "ÎȚI MULȚUMESC pentru con-SEcVENța ta calMĂ.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Let me peek at that.",
+      "romanian": "Hai, dă-mi voie să arunc un ochi.",
+      "transliteration": "Hai, dă-mi VOIE să arunc un OCHI.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Not gonna lie, I’m tempted.",
+      "romanian": "Sincer să fiu, mă tentează.",
+      "transliteration": "SINcer să FIU, mă TENTEAZĂ.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "That’s a solid deal, wow.",
+      "romanian": "Asta e chiar o afacere bună.",
+      "transliteration": "Asta e chiar o aFAcere BUNĂ.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I’m totally in my head.",
+      "romanian": "Sunt complet cu gândurile aiurea.",
+      "transliteration": "Sunt comPLET cu GÂNDURILE AIurea.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Give me the real reason.",
+      "romanian": "Spune-mi pe bune care e motivul.",
+      "transliteration": "SPUNE-mi pe BUNe care e MOtivul.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "Hold on, that’s not fair.",
+      "romanian": "Stai așa, nu e corect.",
+      "transliteration": "Stai așa, nu e coRECT.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T20:32:18.718492"
+    },
+    {
+      "english": "I’ll handle it, no stress.",
+      "romanian": "Mă descurc eu, fără stres.",
+      "transliteration": "Mă deSCURC eu, FĂRĂ stres.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T20:32:18.718492"
     }
   ],
-  "last_updated": "2026-12-23T20:31:51.064657"
+  "last_updated": "2026-12-24T20:32:18.718492"
 }
