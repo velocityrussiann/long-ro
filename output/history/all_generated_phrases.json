@@ -35201,7 +35201,399 @@
       "transliteration": "Spune o APRECIERE cuiva, fara GRABA.",
       "category": "Happiness",
       "generated_at": "2026-12-25T20:29:34.164148"
+    },
+    {
+      "english": "Can I pay contactless here?",
+      "romanian": "Pot plăti fără contact aici?",
+      "transliteration": "Pot PLĂTI FĂRĂ CONtact aICI?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Do you have a size guide?",
+      "romanian": "Aveți un ghid de mărimi?",
+      "transliteration": "Aveți un GHiD de MĂRimi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "What’s the sale end date, if any?",
+      "romanian": "Până când ține reducerea, dacă e?",
+      "transliteration": "PÂnă CÂND țINE reDUCerea, daCĂ e?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Is this price for the whole set?",
+      "romanian": "Prețul acesta e pentru întreg setul?",
+      "transliteration": "prețul aCESta e penTRU înTREG seTUL?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Do you offer price protection later?",
+      "romanian": "Dacă scade prețul, compensați diferența?",
+      "transliteration": "Dacă SCADe PREțul, comPENsați diFErența?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Can I see the item in person?",
+      "romanian": "Pot să văd produsul aici, pe loc?",
+      "transliteration": "POT să VĂD proDUSul aICI, pe LOC?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Do you have eco-friendly packaging?",
+      "romanian": "Aveți ambalaj eco-friendly?",
+      "transliteration": "AVEți amBAj eco-fRIENDly?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "What music do you play during it?",
+      "romanian": "Ce muzică se cântă în timpul ei?",
+      "transliteration": "Ce MUZICĂ se CÂNTĂ în TIMPUL ei?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Are there rules everyone follows closely?",
+      "romanian": "Există reguli pe care le respectă toți?",
+      "transliteration": "EXISTĂ reguli pe care le RESPECTĂ toți?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Who leads the ceremony, usually?",
+      "romanian": "Cine conduce ceremonia, de obicei?",
+      "transliteration": "CINE conduce CEREMONIA, de OBICEI?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Do people make something by hand?",
+      "romanian": "Se face ceva manual, cu mâinile?",
+      "transliteration": "Se FAce ceva MA NUAL, cu MÂINILE?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Tell me about the oldest version.",
+      "romanian": "Spune-mi cum arăta varianta cea mai veche.",
+      "transliteration": "SPUNE-mi cum ARĂTA varianta CEA mai VECHE.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Is there a blessing for the home?",
+      "romanian": "Se face o binecuvântare pentru casă?",
+      "transliteration": "Se face o bineCUVÂNTARE penTRU caSĂ?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "What do you do when it ends?",
+      "romanian": "Ce se face după ce se termină?",
+      "transliteration": "CE se FACE după ce se TERMINĂ?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I love how you make me laugh",
+      "romanian": "Îmi place cum mă faci să râd",
+      "transliteration": "Imi place cum ma faci sa RAD",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Your eyes look so kind tonight",
+      "romanian": "Ochii tăi par atât de calzi, azi",
+      "transliteration": "Ochii tai par ATAT de calzi, aZI",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Let me text you goodnight",
+      "romanian": "Lasă-mă să-ți trimit noapte bună",
+      "transliteration": "Lasa-ma sa-ti trimit NOAPTE buna",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I want to kiss you, seriously",
+      "romanian": "Vreau să te sărut, pe bune",
+      "transliteration": "Vreau sa te saRUT, pe BUne",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Can I meet you after work",
+      "romanian": "Te pot vedea după muncă, azi?",
+      "transliteration": "Te pot VEdea dupa MUNca, aZI?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Tell me what you want most",
+      "romanian": "Spune-mi ce-ți dorești cel mai mult",
+      "transliteration": "Spune-mi ce-ti doREsti cel mai MULT",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I feel sparks when we talk",
+      "romanian": "Simt scântei când vorbim noi doi",
+      "transliteration": "Simt SCANTEI cand vorbim NOI doi",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I’m choosing to forgive today.",
+      "romanian": "Aleg să te iert azi.",
+      "transliteration": "aLEG seh te IERT azhi",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I let the hurt stop here.",
+      "romanian": "Las durerea să se oprească aici.",
+      "transliteration": "las DU-re-ah sa se O-preas-ka aI-chi",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I forgive you, even if it stings.",
+      "romanian": "Te iert, chiar dacă încă înțeapă.",
+      "transliteration": "te IERT, CHI-ar da-ka In-ke In-TEA-pah",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "We can move on, at last.",
+      "romanian": "Putem merge mai departe, în sfârșit.",
+      "transliteration": "PU-tem MER-ge mai DE-parte, in sfârșit",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I’m not holding onto that.",
+      "romanian": "Nu mai țin de asta.",
+      "transliteration": "nu mai TIN de as-ta",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "You can start fresh with me.",
+      "romanian": "Poți s-o iei de la capăt cu mine.",
+      "transliteration": "PO-tzi s-o I-ai de la ka-PET ku mi-nE",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I forgive you, and I rest.",
+      "romanian": "Te iert, și mă odihnesc.",
+      "transliteration": "te IERT, shi ma o-DIH-nesk",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I make room for effort, today.",
+      "romanian": "Îmi fac loc pentru efort, azi.",
+      "transliteration": "Imi FAC loc pentru efort, AZI.",
+      "category": "Strength",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I train my patience, not just muscles.",
+      "romanian": "Îmi antrenez răbdarea, nu doar mușchii.",
+      "transliteration": "Imi antrenez RABDarea, nu DOAR muschii.",
+      "category": "Strength",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Hard feels good when I focus.",
+      "romanian": "Greul se simte bine când mă concentrez.",
+      "transliteration": "Greul se SIMTE bine când ma CONcentreZ.",
+      "category": "Strength",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I slow down to stay strong.",
+      "romanian": "Încetinesc ca să rămân puternic.",
+      "transliteration": "IncetineSC ca sa RAMân PUtErnic.",
+      "category": "Strength",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I keep my promises to myself.",
+      "romanian": "Îmi respect promisiunile făcute mie.",
+      "transliteration": "Imi RESpect PROMisiunile FACute MIE.",
+      "category": "Strength",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I choose discipline over motivation.",
+      "romanian": "Aleg disciplina în locul motivației.",
+      "transliteration": "Aleg disCIplina in LOCul moTIvației.",
+      "category": "Strength",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "My core stays braced, steady.",
+      "romanian": "Miezul e activ, ferm, constant.",
+      "transliteration": "Miezul e acTIV, FERM, CONstant.",
+      "category": "Strength",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Do it scared, just start speaking.",
+      "romanian": "Fa-o chiar daca ti-e frica, incepe sa vorbesti.",
+      "transliteration": "Fa-o CHIAR daca ti-e frica, incepe sa VORBesti.",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Small wins count, even on bad days.",
+      "romanian": "Micile victorii conteaza, chiar si in zile grele.",
+      "transliteration": "Mi-cile VICtorii CON-tea-za, chiar si in ZIle GREle.",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Celebrate effort, not perfect grammar.",
+      "romanian": "Bucura-te de efort, nu de gramatica perfecta.",
+      "transliteration": "Bu-cu-ra-te de EFORT, nu de gra-ma-TI-ca per-fec-TA.",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Say the next sentence, then breathe.",
+      "romanian": "Spune urmatoarea propozitie, apoi respira.",
+      "transliteration": "SPU-ne ur-ma-toa-rea pro-POZI-tie, a-poi RES-pi-ra.",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Ask one real question in Romanian.",
+      "romanian": "Pune o intrebare reala in romana.",
+      "transliteration": "Pu-ne o in-TRE-ba-re re-a-la in RO-ma-na.",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Turn mistakes into stepping stones today.",
+      "romanian": "Transforma greselile in trepte azi.",
+      "transliteration": "Trans-forma GRE-se-li-le in TREP-te A-ZI.",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Choose progress, not excuses, right now.",
+      "romanian": "Alege progresul, nu scuza, chiar acum.",
+      "transliteration": "A-lea-ge PRO-gre-sul, nu SCU-za, chi-ar A-cum.",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Measure twice, act once, with care.",
+      "romanian": "Măsor de două ori, acționez o dată, cu grijă.",
+      "transliteration": "MaSOR de DOuă oRi, acțIonez o dATă, cu gRIjă.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Let silence answer, not your fear.",
+      "romanian": "Las tăcerea să răspundă, nu frica ta.",
+      "transliteration": "Las tăCErea să Răspundă, nu FRiCa ta.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Protect your energy, spend it wisely.",
+      "romanian": "Protejează-ți energia, cheltuiește-o cu înțelepciune.",
+      "transliteration": "Pro-teJeaZă-ți eNERgia, cheltuIește-o cu înțelePCIune.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Choose the hard right over easy wrong.",
+      "romanian": "Alege binele greu, nu răul ușor.",
+      "transliteration": "Alege biNele gReu, nu răUl ușOR.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Before you react, count to ten.",
+      "romanian": "Înainte să reacționezi, numără până la zece.",
+      "transliteration": "Înainte să reACționezi, nuMără Până la ZEce.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Be curious about people, not just plans.",
+      "romanian": "Fii curios despre oameni, nu doar despre planuri.",
+      "transliteration": "Fii cuRioS despre OaMeNi, nu doar des-pre plaNURi.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "Make room for repair, not revenge.",
+      "romanian": "Fă loc pentru reparație, nu pentru răzbunare.",
+      "transliteration": "Fa loc pentru rePaRație, nu pentru răzbuNAre.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I notice tension, then I relax.",
+      "romanian": "Observ tensiunea, apoi mă relaxez.",
+      "transliteration": "Ob-serv TEN-si-u-nea, a-poi mă re-LAX-ez.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I untangle my attention, calmly.",
+      "romanian": "Îmi descurc atenția, calm.",
+      "transliteration": "Îmi des-curc a-teNȚi-a, calm.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I let the moment be imperfect.",
+      "romanian": "Las momentul să fie imperfect.",
+      "transliteration": "Las MO-men-tul să fie im-PER-fect.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "My inner weather steadies now.",
+      "romanian": "Vremea din mine se așază acum.",
+      "transliteration": "Vre-mea din MI-ne se a-ȘA-ZĂ a-cum.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I soften my jaw, slowly.",
+      "romanian": "Îmi înmoaie maxilarul, încet.",
+      "transliteration": "Îmi în-MO-a-IE ma-XI-la-rul, în-CET.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I release the next moment.",
+      "romanian": "Renunț la următorul moment.",
+      "transliteration": "Re-nunț la ur-mă-to-rul MO-men-t.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T19:21:45.320215"
+    },
+    {
+      "english": "I choose kinder words in my head.",
+      "romanian": "Aleg cuvinte mai blânde în mintea mea.",
+      "transliteration": "A-leg CU-vin-te mai BLÂN-de în min-tea MEA.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T19:21:45.320215"
     }
   ],
-  "last_updated": "2026-12-25T20:29:34.164148"
+  "last_updated": "2026-12-26T19:21:45.320215"
 }
