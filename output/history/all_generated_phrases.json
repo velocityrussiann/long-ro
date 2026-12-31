@@ -37161,7 +37161,399 @@
       "transliteration": "Va ROG, VERIFICAȚI-mi TENSIUNEA ACUM.",
       "category": "Emergency & Health",
       "generated_at": "2026-12-30T21:10:24.825877"
+    },
+    {
+      "english": "Which platform is my train from?",
+      "romanian": "De pe ce peroN pleacă trenul meu?",
+      "transliteration": "De pe ce PERON pleaca trenul meu?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Can I tap my phone to pay?",
+      "romanian": "Pot plăti atingând telefonul?",
+      "transliteration": "Pot PLATI atingand telefonul?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Do you have a ticket machine nearby?",
+      "romanian": "Unde e aparatul de bilete aici?",
+      "transliteration": "Unde e APARATUL de bilete aici?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Does this tram have a luggage rack?",
+      "romanian": "Are acest tram vagon pentru bagaje?",
+      "transliteration": "Are acest TRAM vagon pentru BAGAJE?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "How do I find the route map?",
+      "romanian": "Cum ajung la harta liniilor?",
+      "transliteration": "Cum ajung la HARta liniilor?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Is there a bus stop sign here?",
+      "romanian": "E aici un indicator pentru stație?",
+      "transliteration": "E aici un INDICATOR pentru statie?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Where can I get help with fares?",
+      "romanian": "Cine mă ajută cu tarifele, vă rog?",
+      "transliteration": "Cine ma AJUTA cu TARIFELE, va rog?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "I really appreciate your quick response.",
+      "romanian": "Îți mulțumesc, răspunsul tău a fost rapid.",
+      "transliteration": "ÎȚI MULȚUMESC, raspunsul tău a FOST rapid.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Thanks for the honest effort, not just words.",
+      "romanian": "Mulțumesc pentru efortul tău sincer, nu doar pentru vorbe.",
+      "transliteration": "MULȚUMESC pentru EFORTUL tău SINCER, nu DOAR pentru VORBE.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Thank you for catching that mistake for me.",
+      "romanian": "Mulțumesc că ai prins greșeala înainte să ajungă mai departe.",
+      "transliteration": "MULȚUMESC că ai PRINS GREȘEALA înainte să ajungă mai dePARTE.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Your timing was perfect, really.",
+      "romanian": "Ai nimerit momentul perfect, într-adevăr.",
+      "transliteration": "Ai niMErit MOmentul PERfect, înTR-aDEVăR.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Thanks for showing up when it mattered.",
+      "romanian": "Mulțumesc că ai fost acolo când chiar a contat.",
+      "transliteration": "MULȚUMESC că ai FOST aCOLO când chiar a CONtAT.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "I appreciate your calm, problem-solving energy.",
+      "romanian": "Îți mulțumesc pentru energia ta calmă și pentru soluții.",
+      "transliteration": "Îți MULȚUMESC pentru ENERGIA ta CALMă și pentru SOluții.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "I’m grateful you remembered what I said.",
+      "romanian": "Îți mulțumesc că ai ținut minte ce ți-am spus.",
+      "transliteration": "Îți MULȚUMESC că ai ȚINUT minte ce ți-am SPUS.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Is there a subway entrance nearby?",
+      "romanian": "Există o intrare la metrou în apropiere?",
+      "transliteration": "eXISTA o INTrare la MEtru in aPROpiere?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Where is the closest tram stop?",
+      "romanian": "Unde este cea mai apropiată stație de tramvai?",
+      "transliteration": "UNde es-te CEA mai aPROpiata STATie de TRAMvai?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "How do I get there by bus?",
+      "romanian": "Cum ajung acolo cu autobuzul, vă rog?",
+      "transliteration": "kUM aJUng aCOlo ku auTObuZul, va rog?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Which way do I walk to the square?",
+      "romanian": "Pe unde trebuie să merg până la piață?",
+      "transliteration": "pe UNde TRebuie sa MERG panA la PIață?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Can you point out the main entrance?",
+      "romanian": "Îmi puteți arăta intrarea principală, vă rog?",
+      "transliteration": "i-mi pu-teți aRĂta INtrarea priNCIPală, va rog?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Is this the road to the airport?",
+      "romanian": "Drumul acesta duce la aeroport?",
+      "transliteration": "DROMul aCESta DUce la aERport?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "What street is it exactly on?",
+      "romanian": "Pe ce stradă este exact?",
+      "transliteration": "pe ke STRAda es-te eXACT?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Where is baggage storage nearby?",
+      "romanian": "Unde pot lăsa bagajele, există un depozit aici?",
+      "transliteration": "UNde pot LASA bagaJeLe, eXIS-ta un dePOzit aici?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "I lost my passport, help please.",
+      "romanian": "Mi-am pierdut pașaportul, mă puteți ajuta vă rog?",
+      "transliteration": "mi-am PIErdut paSAportul, ma puTeți aJUta va rog?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Do I need a transit visa?",
+      "romanian": "Am nevoie de viză pentru tranzit?",
+      "transliteration": "am NEvoie de VIza penTRU tranZIT?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Can I change seats for free?",
+      "romanian": "Pot schimba locurile fără taxă?",
+      "transliteration": "pot SCHIMba loCUriLe FArA taXa?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Is there a lounge I can enter?",
+      "romanian": "Există o sală de așteptare unde pot intra?",
+      "transliteration": "eXIS-ta o saLA de aSTEptaRe unde pot INtra?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Where can I print boarding documents?",
+      "romanian": "Unde pot printa documentele de îmbarcare?",
+      "transliteration": "UNde pot PRINta docuMENTele de imBARcare?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "My boarding pass won't scan, sorry.",
+      "romanian": "Permisul de îmbarcare nu se scanează, îmi cer scuze.",
+      "transliteration": "perMISul de imBARcare nu se scaNEaZa, imi CER scuZe",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "I want a contactless card, please.",
+      "romanian": "Vreau sa activezi plata contactless, te rog.",
+      "transliteration": "VREAU sa ACTIVEZI plata CONTACTLESS, te rog.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "How do I apply for a card?",
+      "romanian": "Cum pot solicita un card, va rog?",
+      "transliteration": "Cum POT SOLICITA un CARD, va rog?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Can you tell my exchange rate?",
+      "romanian": "Care este cursul de schimb azi?",
+      "transliteration": "CARe este CURSul de SCHIMB azi?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Is my money insured up to a limit?",
+      "romanian": "Sunt banii mei garantati pana la un plafon?",
+      "transliteration": "SUNT banii MEI garantati pana la un PLAfon?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Can I link my bank to Apple Pay?",
+      "romanian": "Se poate folosi cardul la Apple Pay?",
+      "transliteration": "SE poate FOLOsi cardul la APple PAY?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "How can I report lost card instantly?",
+      "romanian": "Imi pierd cardul, cum il blochez imediat?",
+      "transliteration": "Imi PIERD carDUL, cum il BLOChez IMediat?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "I need a higher transfer limit.",
+      "romanian": "As vrea sa maresc limita pentru transferuri.",
+      "transliteration": "AS vrea sa MAresc LImita pentru TRANSferuri.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "I’m grateful you listened without fixing.",
+      "romanian": "Îți mulțumesc că ai ascultat fără să mă repari.",
+      "transliteration": "îți mULTzumesc că ai ASculTAT fără să mă rePARi",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Your kindness feels honest and real.",
+      "romanian": "Bunătatea ta se simte sinceră și reală.",
+      "transliteration": "bunĂtatea ta se SIMte SINceră și reALĂ",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "That was thoughtful, not performative.",
+      "romanian": "A fost atent, nu doar de fațadă.",
+      "transliteration": "a fost aTENt, nu doar de fAțadă",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Thanks for meeting me where I am.",
+      "romanian": "Mulțumesc că m-ai întâmpinat acolo unde sunt.",
+      "transliteration": "mULtumesc că m-ai înTÂmpinat aCOlo unde sunt",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "I appreciate your calm, kind presence.",
+      "romanian": "Îți apreciez prezența calmă și bună.",
+      "transliteration": "îți aPREciez preZENța CALMă și BUNĂ",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "You chose patience over speed.",
+      "romanian": "Ai ales răbdare în loc de grabă.",
+      "transliteration": "ai aLES răbdaRE în loc de GRABĂ",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Thanks for the gentle honesty today.",
+      "romanian": "Mulțumesc pentru onestitatea ta blândă, azi.",
+      "transliteration": "mULzumesc pentru oneSTItaTea ta BLÂndă, aZI",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Let’s plan our weekend at home.",
+      "romanian": "Hai să ne planificăm weekendul acasă.",
+      "transliteration": "Hai sa ne planificam WEEKendul aCASA.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Who’s baking, tell me now!",
+      "romanian": "Cine coace, spune-mi acum!",
+      "transliteration": "CIne coace, spUNe-mi aCum!",
+      "category": "Family & Home",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Your mom will love these flowers.",
+      "romanian": "Mama ta o sa iubească florile astea.",
+      "transliteration": "MaMA ta o sa IUbEasca FLorile aSTEA.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "The kids need quiet before bed.",
+      "romanian": "Copiii au nevoie de liniște înainte de culcare.",
+      "transliteration": "CoPIii au NEvoie de liNISte inAINte de culcare.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Can we hang the laundry together?",
+      "romanian": "Putem să agățăm rufele împreună?",
+      "transliteration": "PUtem sa aGATam RUfele imPREuna?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "I’ll fold the blankets, you rest.",
+      "romanian": "Eu împachetez păturile, tu te odihnești.",
+      "transliteration": "Eu imPAchez paTUri le, tu te oDIHnesti.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Did the dog drink some water?",
+      "romanian": "A băut câinele apă puțin?",
+      "transliteration": "A BAUt caInele apa PUțin?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Feel your feet, you’re safe here.",
+      "romanian": "Simte-ți picioarele, ești în siguranță aici.",
+      "transliteration": "Simte-ti PICIOARELE, EȘTI în SIGURANȚĂ AICI.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Smile softly, then breathe out.",
+      "romanian": "Zâmbește ușor, apoi expiră.",
+      "transliteration": "ZÂMBEȘTE uȘOR, APOI eXPIRE.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Put on one song, sing free.",
+      "romanian": "Pune un cântec, cântă liber.",
+      "transliteration": "PUNE UN CÂNTEC, CÂNTĂ liBER.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Let today be lighter, not perfect.",
+      "romanian": "Lasă azi să fie mai ușor, nu perfect.",
+      "transliteration": "LASĂ AZI să fie mai UȘOR, nu PERfect.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Ask, what’s one good thing now?",
+      "romanian": "Întreabă-te, care e un lucru bun acum?",
+      "transliteration": "ÎNTREABĂ-TE, CARe e un LUCRU BUN ACIUM.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Clean just one dish, then pause.",
+      "romanian": "Spală doar un vas, apoi fă o pauză.",
+      "transliteration": "SPALĂ DOAR UN VAS, aPOI fă o PAUZĂ.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T21:17:26.901705"
+    },
+    {
+      "english": "Send one message, keep it kind.",
+      "romanian": "Trimite un mesaj, păstrează-l bun.",
+      "transliteration": "TRIMITE un ME SAJ, PĂSTREAZĂ-L BUN.",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T21:17:26.901705"
     }
   ],
-  "last_updated": "2026-12-30T21:10:24.825877"
+  "last_updated": "2026-12-31T21:17:26.901705"
 }

@@ -1607,7 +1607,39 @@
     {
       "category": "Emergency & Health",
       "date": "2026-12-30"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-30T21:10:24.850244"
+  "last_updated": "2026-12-31T21:17:26.935213"
 }
